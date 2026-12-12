@@ -120,7 +120,7 @@ the repository owner's licensing decisions before redistributing code.
 ## Publication record
 
 This directory is prepared for the existing public repository:
-https://github.com/adithya79359/Network-Intrusion-Detection-System/tree/main/research/cic-cross-year-2026-12
+https://github.com/adithya79359/Network-Intrusion-Detection-System/tree/research-cic-2026/research/cic-cross-year-2026-12
 Its presence in a remotely accessible commit, rather than a local build, is the
 publication record. No Zenodo DOI is claimed. `PACKAGE.json` records build
 scope. No original manuscript, journal template, author contact information or
