@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-12-12T16:08:37.037797+00:00",
+  "kind": "public",
+  "repository": "https://github.com/adithya79359/Network-Intrusion-Detection-System",
+  "public_path": "research/cic-cross-year-2026-12",
+  "local_build_is_not_evidence_of_remote_publication": true,
+  "contains_2017_sample_values": false,
+  "contains_2018_sample_values": true,
+  "main_score_files": 330,
+  "day_score_files": 45,
+  "model_fits": 105,
+  "manifest_note": "SHA256SUMS.json hashes all included files except itself."
+}
