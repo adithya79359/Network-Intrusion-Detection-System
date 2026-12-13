@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "fits": 15,
+  "score_files": 45,
+  "metric_rows": 90,
+  "saved_score_records": 4481985,
+  "all_scores_metrics_memberships_verified": true,
+  "actual_date_partitions_disjoint": true,
+  "distinct_date_allocations": 5,
+  "note": "Five seeds need not yield five distinct date allocations; only five capture dates exist. The same seed number does not hold training composition fixed between grouping methods."
+}

@@ -1,0 +1,87 @@
+{
+  "status": "passed",
+  "completed_utc": "2026-12-13T11:34:23.066824+00:00",
+  "analysis_code_sha256": "0145ea8aa3f8fc7d705b5255b22f058e68589060728c182335f86b633925e74b",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "fits": 90,
+  "metric_rows": 660,
+  "score_files": 330,
+  "saved_score_records": 44219667,
+  "all_score_memberships_labels_and_metrics_verified": true,
+  "source_validation_fpr_cap_verified": true,
+  "maximum_metric_errors": {
+    "accuracy": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "fpr": 0.0,
+    "ap": 0.0,
+    "roc_auc": 0.0,
+    "tn": 0.0,
+    "fp": 0.0,
+    "fn": 0.0,
+    "tp": 0.0
+  },
+  "baseline_comparison": {
+    "previous_2018": {
+      "metric_rows": 330,
+      "score_arrays": 165,
+      "maximum_errors": {
+        "accuracy": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "ap": 0.0,
+        "roc_auc": 0.0,
+        "tn": 0.0,
+        "fp": 0.0,
+        "fn": 0.0,
+        "tp": 0.0,
+        "threshold": 0.0,
+        "n": 0.0,
+        "training_n": 0.0
+      },
+      "predictive_metrics_exact": true,
+      "sorted_full_arrays_exact": true
+    },
+    "previous_day_2017": {
+      "metric_rows": 90,
+      "score_arrays": 45,
+      "maximum_errors": {
+        "accuracy": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "ap": 0.0,
+        "roc_auc": 0.0,
+        "tn": 0.0,
+        "fp": 0.0,
+        "fn": 0.0,
+        "tp": 0.0,
+        "threshold": 0.0,
+        "n": 0.0,
+        "training_n": 0.0
+      },
+      "predictive_metrics_exact": true,
+      "sorted_full_arrays_exact": true
+    }
+  },
+  "file_splits_disjoint": true,
+  "day_splits_disjoint": true,
+  "source_seed_splits_with_any_date_overlap": 0,
+  "source_conflict_refit_validation_and_internal_date_disjoint": true,
+  "distinct_date_allocations_by_source": {
+    "2017": 5,
+    "2018": 5
+  },
+  "fit_warnings": [],
+  "warning": "Five seeds are repeated splits of the same sampled datasets, not independent population draws. SD is descriptive, not a confidence interval. Oracle target thresholds use test labels and are diagnostic only."
+}

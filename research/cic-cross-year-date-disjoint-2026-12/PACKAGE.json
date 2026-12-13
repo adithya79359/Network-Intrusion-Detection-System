@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-12-13T16:37:47.889076+00:00",
+  "kind": "public",
+  "primary_source_partitions": "capture-date-disjoint in both years",
+  "model_fits": 90,
+  "complete_score_files": 330,
+  "evaluations": 660,
+  "contains_2017_sample_values": true,
+  "contains_2018_sample_values": true,
+  "previous_protocol": "../cic-cross-year-2026-12",
+  "public_path": "research/cic-cross-year-date-disjoint-2026-12",
+  "publication_note": "Remote commit, not local staging, establishes publication."
+}

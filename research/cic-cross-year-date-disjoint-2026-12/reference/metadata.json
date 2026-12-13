@@ -1,0 +1,623 @@
+{
+  "schema_version": 2,
+  "status": "complete",
+  "data_mode": "benchmark_csv",
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "models": [
+    "LR",
+    "RF",
+    "HGB"
+  ],
+  "feature_counts": [
+    6,
+    12
+  ],
+  "cap_per_file": 30000,
+  "features": [
+    "duration",
+    "fwd_packets",
+    "bwd_packets",
+    "fwd_bytes",
+    "bwd_bytes",
+    "fwd_len_mean",
+    "bwd_len_mean",
+    "flow_iat_mean",
+    "flow_iat_std",
+    "fwd_iat_mean",
+    "bwd_iat_mean",
+    "packet_len_mean"
+  ],
+  "before_clean": [
+    240000,
+    300000
+  ],
+  "after_clean": [
+    181704,
+    227116
+  ],
+  "cleaning": {
+    "2017": {
+      "input_rows": 240000,
+      "conflicting_label_rows_removed": 19896,
+      "duplicate_rows_removed": 38400,
+      "output_rows": 181704,
+      "benign_rows": 154732,
+      "attack_rows": 26972
+    },
+    "2018": {
+      "input_rows": 300000,
+      "conflicting_label_rows_removed": 52736,
+      "duplicate_rows_removed": 20148,
+      "output_rows": 227116,
+      "benign_rows": 189545,
+      "attack_rows": 37571
+    }
+  },
+  "files": {
+    "2017": [
+      {
+        "file": "MachineLearningCVE\\Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+        "sha256": "6ff1580f5f81c0ae28a26f7631721018577f5f7c5e0feac28b795fcfe7b411ee",
+        "raw": 225745,
+        "valid": 225745,
+        "sampled": 30000,
+        "repeated_headers_removed": 0,
+        "all_missing_rows_removed": 0,
+        "missing_or_nonfinite_cells": 0,
+        "label_counts_before_sampling": {
+          "ddos": 128027,
+          "benign": 97718
+        }
+      },
+      {
+        "file": "MachineLearningCVE\\Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+        "sha256": "ca1824c51bfbb7b3c72290a11be04366ba8815878c6a1cc5c44cb1cee269e99b",
+        "raw": 286467,
+        "valid": 286467,
+        "sampled": 30000,
+        "repeated_headers_removed": 0,
+        "all_missing_rows_removed": 0,
+        "missing_or_nonfinite_cells": 0,
+        "label_counts_before_sampling": {
+          "benign": 127537,
+          "portscan": 158930
+        }
+      },
+      {
+        "file": "MachineLearningCVE\\Friday-WorkingHours-Morning.pcap_ISCX.csv",
+        "sha256": "53a41c24d570ea83b7ac55b2e94df94e7a8216aeb80a2af0246b6bc8bb543000",
+        "raw": 191033,
+        "valid": 191033,
+        "sampled": 30000,
+        "repeated_headers_removed": 0,
+        "all_missing_rows_removed": 0,
+        "missing_or_nonfinite_cells": 0,
+        "label_counts_before_sampling": {
+          "benign": 189067,
+          "bot": 1966
+        }
+      },
+      {
+        "file": "MachineLearningCVE\\Monday-WorkingHours.pcap_ISCX.csv",
+        "sha256": "852c4beb34eda186f32561fa79df7a0747e92e1a6535b01270820dd9ffe17f34",
+        "raw": 529918,
+        "valid": 529918,
+        "sampled": 30000,
+        "repeated_headers_removed": 0,
+        "all_missing_rows_removed": 0,
+        "missing_or_nonfinite_cells": 0,
+        "label_counts_before_sampling": {
+          "benign": 529918
+        }
+      },
+      {
+        "file": "MachineLearningCVE\\Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+        "sha256": "6bcda3857c2504676034e3ea57762d38393cc734cb377a726bd5cb153961b1b5",
+        "raw": 288602,
+        "valid": 288602,
+        "sampled": 30000,
+        "repeated_headers_removed": 0,
+        "all_missing_rows_removed": 0,
+        "missing_or_nonfinite_cells": 0,
+        "label_counts_before_sampling": {
+          "benign": 288566,
+          "infiltration": 36
+        }
+      },
+      {
+        "file": "MachineLearningCVE\\Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+        "sha256": "d67066211fb1689c78406f1506f4c44704ecb92088353d5c96d96d6474eb819d",
+        "raw": 170366,
+        "valid": 170366,
+        "sampled": 30000,
+        "repeated_headers_removed": 0,
+        "all_missing_rows_removed": 0,
+        "missing_or_nonfinite_cells": 0,
+        "label_counts_before_sampling": {
+          "benign": 168186,
+          "webattackbruteforce": 1507,
+          "webattackxss": 652,
+          "webattacksqlinjection": 21
+        }
+      },
+      {
+        "file": "MachineLearningCVE\\Tuesday-WorkingHours.pcap_ISCX.csv",
+        "sha256": "52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851",
+        "raw": 445909,
+        "valid": 445909,
+        "sampled": 30000,
+        "repeated_headers_removed": 0,
+        "all_missing_rows_removed": 0,
+        "missing_or_nonfinite_cells": 0,
+        "label_counts_before_sampling": {
+          "benign": 432074,
+          "ftppatator": 7938,
+          "sshpatator": 5897
+        }
+      },
+      {
+        "file": "MachineLearningCVE\\Wednesday-workingHours.pcap_ISCX.csv",
+        "sha256": "893c27dc968bf7a8adef1689f90be55ca4a4dc3088fb63d6ff247ac56856df2a",
+        "raw": 692703,
+        "valid": 692703,
+        "sampled": 30000,
+        "repeated_headers_removed": 0,
+        "all_missing_rows_removed": 0,
+        "missing_or_nonfinite_cells": 0,
+        "label_counts_before_sampling": {
+          "benign": 440031,
+          "doshulk": 231073,
+          "dosslowloris": 5796,
+          "dosslowhttptest": 5499,
+          "dosgoldeneye": 10293,
+          "heartbleed": 11
+        }
+      }
+    ],
+    "2018": [
+      {
+        "file": "Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+        "sha256": "b78f5099a0dbf249f4392d2b8e56c6bbd7abf6203f70341d3281882d61f41a8b",
+        "raw": 46532,
+        "valid": 46532,
+        "sampled": 30000,
+        "repeated_headers_removed": 0,
+        "all_missing_rows_removed": 0,
+        "missing_or_nonfinite_cells": 0,
+        "label_counts_before_sampling": {
+          "benign": 33513,
+          "bot": 13019
+        }
+      },
+      {
+        "file": "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+        "sha256": "b10bc92d996e7796443b2f2e21688951a88a94feba2bf47fa01a4c093dda94b0",
+        "raw": 49476,
+        "valid": 49476,
+        "sampled": 30000,
+        "repeated_headers_removed": 0,
+        "all_missing_rows_removed": 0,
+        "missing_or_nonfinite_cells": 0,
+        "label_counts_before_sampling": {
+          "dosattackshulk": 21800,
+          "benign": 20611,
+          "dosattacksslowhttptest": 7065
+        }
+      },
+      {
+        "file": "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv",
+        "sha256": "ca0f32cacdec062ffabf707f502148f894439c65de348b45fe490219354e2e4c",
+        "raw": 41937,
+        "valid": 41937,
+        "sampled": 30000,
+        "repeated_headers_removed": 0,
+        "all_missing_rows_removed": 0,
+        "missing_or_nonfinite_cells": 0,
+        "label_counts_before_sampling": {
+          "benign": 41936,
+          "sqlinjection": 1
+        }
+      },
+      {
+        "file": "Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+        "sha256": "cdde2f7ab4a7d785a309ed18548dcf8605830578cedeeb91a566d9c9229d65f9",
+        "raw": 30914,
+        "valid": 30914,
+        "sampled": 30000,
+        "repeated_headers_removed": 0,
+        "all_missing_rows_removed": 0,
+        "missing_or_nonfinite_cells": 0,
+        "label_counts_before_sampling": {
+          "benign": 29450,
+          "ddosattacksloichttp": 1464
+        }
+      },
+      {
+        "file": "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+        "sha256": "d1a91318fe71beac1281cf08ec49dc2f3a8336c8056ec08192c5682f53964ed5",
+        "raw": 48182,
+        "valid": 48178,
+        "sampled": 30000,
+        "repeated_headers_removed": 4,
+        "all_missing_rows_removed": 0,
+        "missing_or_nonfinite_cells": 0,
+        "label_counts_before_sampling": {
+          "benign": 34371,
+          "infilteration": 13807
+        }
+      },
+      {
+        "file": "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+        "sha256": "d944b1aed24e32e27a746bd7fcdcbd866e8cd8dd687970bb1fd7f82bb6f9e631",
+        "raw": 44050,
+        "valid": 44050,
+        "sampled": 30000,
+        "repeated_headers_removed": 0,
+        "all_missing_rows_removed": 0,
+        "missing_or_nonfinite_cells": 0,
+        "label_counts_before_sampling": {
+          "benign": 41954,
+          "dosattacksgoldeneye": 1487,
+          "dosattacksslowloris": 609
+        }
+      },
+      {
+        "file": "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+        "sha256": "1428b6dc072076c67848d66cc9ed9864d370da721b300d39e9980494fa32d440",
+        "raw": 43684,
+        "valid": 43684,
+        "sampled": 30000,
+        "repeated_headers_removed": 0,
+        "all_missing_rows_removed": 0,
+        "missing_or_nonfinite_cells": 0,
+        "label_counts_before_sampling": {
+          "benign": 43684
+        }
+      },
+      {
+        "file": "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+        "sha256": "192890e0b772d307aa33854105d7b7c0f31f90a50acba50bf367ee89c716bc62",
+        "raw": 45547,
+        "valid": 45547,
+        "sampled": 30000,
+        "repeated_headers_removed": 0,
+        "all_missing_rows_removed": 0,
+        "missing_or_nonfinite_cells": 0,
+        "label_counts_before_sampling": {
+          "benign": 29732,
+          "sshbruteforce": 8393,
+          "ftpbruteforce": 7422
+        }
+      },
+      {
+        "file": "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+        "sha256": "bb286dff73f05b5c197582d2840c5897ea841573d03065f569eac29388860109",
+        "raw": 50053,
+        "valid": 50053,
+        "sampled": 30000,
+        "repeated_headers_removed": 0,
+        "all_missing_rows_removed": 0,
+        "missing_or_nonfinite_cells": 0,
+        "label_counts_before_sampling": {
+          "ddosattackhoic": 32147,
+          "benign": 17418,
+          "ddosattackloicudp": 488
+        }
+      },
+      {
+        "file": "Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv",
+        "sha256": "109eac6df5f6aa3d17dc92cefb0b20eb4d2dde049a7089f81fc319327fcaef3c",
+        "raw": 46291,
+        "valid": 46288,
+        "sampled": 30000,
+        "repeated_headers_removed": 3,
+        "all_missing_rows_removed": 0,
+        "missing_or_nonfinite_cells": 0,
+        "label_counts_before_sampling": {
+          "benign": 42606,
+          "infilteration": 3682
+        }
+      }
+    ]
+  },
+  "splits": [
+    {
+      "source": "2017",
+      "seed": 42,
+      "train": {
+        "rows": 93434,
+        "attacks": 837,
+        "groups": [
+          "MachineLearningCVE\\Friday-WorkingHours-Morning.pcap_ISCX.csv",
+          "MachineLearningCVE\\Monday-WorkingHours.pcap_ISCX.csv",
+          "MachineLearningCVE\\Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+          "MachineLearningCVE\\Tuesday-WorkingHours.pcap_ISCX.csv"
+        ]
+      },
+      "validation": {
+        "rows": 52673,
+        "attacks": 25388,
+        "groups": [
+          "MachineLearningCVE\\Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+          "MachineLearningCVE\\Wednesday-workingHours.pcap_ISCX.csv"
+        ]
+      },
+      "internal_test": {
+        "rows": 35597,
+        "attacks": 747,
+        "groups": [
+          "MachineLearningCVE\\Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+          "MachineLearningCVE\\Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv"
+        ]
+      },
+      "external_test": {
+        "rows": 226367,
+        "attacks": 36989,
+        "groups": [
+          "Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+          "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+          "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv"
+        ]
+      },
+      "cross_overlap_removed": 749
+    },
+    {
+      "source": "2018",
+      "seed": 42,
+      "train": {
+        "rows": 136448,
+        "attacks": 11083,
+        "groups": [
+          "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+          "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv"
+        ]
+      },
+      "validation": {
+        "rows": 44060,
+        "attacks": 15201,
+        "groups": [
+          "Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+          "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv"
+        ]
+      },
+      "internal_test": {
+        "rows": 46608,
+        "attacks": 11287,
+        "groups": [
+          "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv"
+        ]
+      },
+      "external_test": {
+        "rows": 180955,
+        "attacks": 26920,
+        "groups": [
+          "MachineLearningCVE\\Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+          "MachineLearningCVE\\Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+          "MachineLearningCVE\\Friday-WorkingHours-Morning.pcap_ISCX.csv",
+          "MachineLearningCVE\\Monday-WorkingHours.pcap_ISCX.csv",
+          "MachineLearningCVE\\Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+          "MachineLearningCVE\\Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+          "MachineLearningCVE\\Tuesday-WorkingHours.pcap_ISCX.csv",
+          "MachineLearningCVE\\Wednesday-workingHours.pcap_ISCX.csv"
+        ]
+      },
+      "cross_overlap_removed": 749
+    },
+    {
+      "source": "2017",
+      "seed": 43,
+      "train": {
+        "rows": 85936,
+        "attacks": 17458,
+        "groups": [
+          "MachineLearningCVE\\Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+          "MachineLearningCVE\\Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+          "MachineLearningCVE\\Friday-WorkingHours-Morning.pcap_ISCX.csv",
+          "MachineLearningCVE\\Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv"
+        ]
+      },
+      "validation": {
+        "rows": 48433,
+        "attacks": 359,
+        "groups": [
+          "MachineLearningCVE\\Monday-WorkingHours.pcap_ISCX.csv",
+          "MachineLearningCVE\\Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv"
+        ]
+      },
+      "internal_test": {
+        "rows": 47335,
+        "attacks": 9155,
+        "groups": [
+          "MachineLearningCVE\\Tuesday-WorkingHours.pcap_ISCX.csv",
+          "MachineLearningCVE\\Wednesday-workingHours.pcap_ISCX.csv"
+        ]
+      },
+      "external_test": {
+        "rows": 226367,
+        "attacks": 36989,
+        "groups": [
+          "Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+          "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+          "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv"
+        ]
+      },
+      "cross_overlap_removed": 749
+    },
+    {
+      "source": "2018",
+      "seed": 43,
+      "train": {
+        "rows": 134616,
+        "attacks": 23417,
+        "groups": [
+          "Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+          "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+          "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv"
+        ]
+      },
+      "validation": {
+        "rows": 49305,
+        "attacks": 1431,
+        "groups": [
+          "Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv"
+        ]
+      },
+      "internal_test": {
+        "rows": 43195,
+        "attacks": 12723,
+        "groups": [
+          "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv"
+        ]
+      },
+      "external_test": {
+        "rows": 180955,
+        "attacks": 26920,
+        "groups": [
+          "MachineLearningCVE\\Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+          "MachineLearningCVE\\Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+          "MachineLearningCVE\\Friday-WorkingHours-Morning.pcap_ISCX.csv",
+          "MachineLearningCVE\\Monday-WorkingHours.pcap_ISCX.csv",
+          "MachineLearningCVE\\Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+          "MachineLearningCVE\\Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+          "MachineLearningCVE\\Tuesday-WorkingHours.pcap_ISCX.csv",
+          "MachineLearningCVE\\Wednesday-workingHours.pcap_ISCX.csv"
+        ]
+      },
+      "cross_overlap_removed": 749
+    },
+    {
+      "source": "2017",
+      "seed": 44,
+      "train": {
+        "rows": 79730,
+        "attacks": 1035,
+        "groups": [
+          "MachineLearningCVE\\Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+          "MachineLearningCVE\\Monday-WorkingHours.pcap_ISCX.csv",
+          "MachineLearningCVE\\Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+          "MachineLearningCVE\\Tuesday-WorkingHours.pcap_ISCX.csv"
+        ]
+      },
+      "validation": {
+        "rows": 47790,
+        "attacks": 8873,
+        "groups": [
+          "MachineLearningCVE\\Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+          "MachineLearningCVE\\Wednesday-workingHours.pcap_ISCX.csv"
+        ]
+      },
+      "internal_test": {
+        "rows": 54184,
+        "attacks": 17064,
+        "groups": [
+          "MachineLearningCVE\\Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+          "MachineLearningCVE\\Friday-WorkingHours-Morning.pcap_ISCX.csv"
+        ]
+      },
+      "external_test": {
+        "rows": 226367,
+        "attacks": 36989,
+        "groups": [
+          "Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+          "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+          "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv"
+        ]
+      },
+      "cross_overlap_removed": 749
+    },
+    {
+      "source": "2018",
+      "seed": 44,
+      "train": {
+        "rows": 139227,
+        "attacks": 28446,
+        "groups": [
+          "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+          "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv"
+        ]
+      },
+      "validation": {
+        "rows": 39936,
+        "attacks": 4811,
+        "groups": [
+          "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+          "Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv"
+        ]
+      },
+      "internal_test": {
+        "rows": 47953,
+        "attacks": 4314,
+        "groups": [
+          "Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+          "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv"
+        ]
+      },
+      "external_test": {
+        "rows": 180955,
+        "attacks": 26920,
+        "groups": [
+          "MachineLearningCVE\\Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+          "MachineLearningCVE\\Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+          "MachineLearningCVE\\Friday-WorkingHours-Morning.pcap_ISCX.csv",
+          "MachineLearningCVE\\Monday-WorkingHours.pcap_ISCX.csv",
+          "MachineLearningCVE\\Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+          "MachineLearningCVE\\Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+          "MachineLearningCVE\\Tuesday-WorkingHours.pcap_ISCX.csv",
+          "MachineLearningCVE\\Wednesday-workingHours.pcap_ISCX.csv"
+        ]
+      },
+      "cross_overlap_removed": 749
+    }
+  ],
+  "latency_measured": true,
+  "prediction_preview_limit_per_evaluation": 2000,
+  "prediction_preview_rows": 288000,
+  "prediction_preview_sampling": "uniform without replacement, seeded per evaluation",
+  "demo_rows_per_group": null,
+  "experiment_sha256": "a9182a4acb7797a1b199508c371c04413b6bf6eb4c1d8eca823df69b6d0481f6"
+}

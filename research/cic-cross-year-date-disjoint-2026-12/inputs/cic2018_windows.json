@@ -1,0 +1,2990 @@
+{
+  "source": "CSE-CIC-IDS2018 / AWS public bucket",
+  "seed": 20261212,
+  "accessed_utc": "2026-12-12T04:25:14.080912+00:00",
+  "method": "One seeded random byte window per equal-size stratum. Drop boundary lines, keep header.",
+  "strata_per_file": 48,
+  "window_bytes": 327680,
+  "files": [
+    {
+      "source": "https://cse-cic-ids2018.s3.ca-central-1.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+      "etag": "\"2cef2d9c87fc74df84d7424f6949f1b3-22\"",
+      "original_bytes": 352368373,
+      "filename": "Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+      "sha256": "b78f5099a0dbf249f4392d2b8e56c6bbd7abf6203f70341d3281882d61f41a8b",
+      "windows": [
+        {
+          "start": 6448183,
+          "stop_exclusive": 6775863,
+          "rows": 1056,
+          "sha256": "2e5735f72f783ce254b6a5caaa63f83d088914d6a97893e5f230d98dcb806081"
+        },
+        {
+          "start": 11024476,
+          "stop_exclusive": 11352156,
+          "rows": 906,
+          "sha256": "8d026d5e4c1aad34ed729ce7c82c2618fe931eceeeb2d4f7b2117a18f75644b1"
+        },
+        {
+          "start": 16658802,
+          "stop_exclusive": 16986482,
+          "rows": 818,
+          "sha256": "1adc5f18977f5c7d8d2e1c9c55a6a8f9e07e81faa0d55b284256ecfa4753b09e"
+        },
+        {
+          "start": 24091299,
+          "stop_exclusive": 24418979,
+          "rows": 1060,
+          "sha256": "57a913ff205dae5030084d0fc522e0870f8ad842a31845f562005e1255cbc2a7"
+        },
+        {
+          "start": 34671178,
+          "stop_exclusive": 34998858,
+          "rows": 1058,
+          "sha256": "db1a8d9bcb5931a400fd121620e1b75279bd86a1a700383dfcb1e8118ac0992f"
+        },
+        {
+          "start": 38010804,
+          "stop_exclusive": 38338484,
+          "rows": 1067,
+          "sha256": "9e9240f3479ca20acc0f8ec24d53e56cd66860014b5cf05f36ec7ca7ba1bc8eb"
+        },
+        {
+          "start": 49038614,
+          "stop_exclusive": 49366294,
+          "rows": 1064,
+          "sha256": "601c13d6e32c6f107981cf1bb511e71f1a36c37b1c16ad8339bde903a5f67234"
+        },
+        {
+          "start": 55249321,
+          "stop_exclusive": 55577001,
+          "rows": 1068,
+          "sha256": "3dd631c1370caa943e4099db127464ad94c40fbfe5e76c3d01d99c4bae4ac96f"
+        },
+        {
+          "start": 60656228,
+          "stop_exclusive": 60983908,
+          "rows": 1060,
+          "sha256": "25ec9915e7ea0c22a4f0be0f7b10f0e65150b7b253d3b1ad731a7f8a4d41a61d"
+        },
+        {
+          "start": 68071803,
+          "stop_exclusive": 68399483,
+          "rows": 1062,
+          "sha256": "a662c7fe0248c36d22fe69328e3aa56500625cfab70efceb8e94c1c77cecf362"
+        },
+        {
+          "start": 75504144,
+          "stop_exclusive": 75831824,
+          "rows": 998,
+          "sha256": "f1d6bce824375ae3c5eaa7cf0d0350af65a2aed9698c5efb7231042ea45af56d"
+        },
+        {
+          "start": 86703988,
+          "stop_exclusive": 87031668,
+          "rows": 1014,
+          "sha256": "fcbe857d7396718eb755d1ce52912e7593c81768441cdcc327a78ffe0927fea8"
+        },
+        {
+          "start": 92509190,
+          "stop_exclusive": 92836870,
+          "rows": 1066,
+          "sha256": "809778008d2912c8134c392479d094760a627429635b37c8a69565542f7bc77b"
+        },
+        {
+          "start": 96540225,
+          "stop_exclusive": 96867905,
+          "rows": 1056,
+          "sha256": "aaeb266ff5882175ce603791b8dd1682d1e680efa822bd28b62f790fabb9f677"
+        },
+        {
+          "start": 106158922,
+          "stop_exclusive": 106486602,
+          "rows": 1053,
+          "sha256": "d9802846a1c402ed2d7e8d9c7904d2eb34c3bcf03ffa229f8cff607ff7b052b3"
+        },
+        {
+          "start": 111526711,
+          "stop_exclusive": 111854391,
+          "rows": 1065,
+          "sha256": "a14093e5b382770290fca2ff7b8c3a1b9430e3afaeb699ec24c300cbf1ba02bc"
+        },
+        {
+          "start": 117774864,
+          "stop_exclusive": 118102544,
+          "rows": 974,
+          "sha256": "e89966752cec3a2a8e752c67284b537e6afa0bd7676e93728abd2f16371f3e22"
+        },
+        {
+          "start": 131491365,
+          "stop_exclusive": 131819045,
+          "rows": 905,
+          "sha256": "a7ed5700fecfd3d205ed66cc1ddcd8d22ba91b604bf81e7757b1dcd007a1d1f1"
+        },
+        {
+          "start": 136188967,
+          "stop_exclusive": 136516647,
+          "rows": 907,
+          "sha256": "dd99e8e656260a3be9fe19105c4a34f980235f6e96eb64aa9a691f997c131d5f"
+        },
+        {
+          "start": 140598759,
+          "stop_exclusive": 140926439,
+          "rows": 959,
+          "sha256": "6c804b5a1c5c1b12632f7799514a98284dfc5cc89a4751b59c2fc3a43f8d7e28"
+        },
+        {
+          "start": 151673321,
+          "stop_exclusive": 152001001,
+          "rows": 854,
+          "sha256": "47d4f7bd441c284a7344db8aeedb9692bf162fa4e91d4f31cfbb0351f96f09da"
+        },
+        {
+          "start": 160209493,
+          "stop_exclusive": 160537173,
+          "rows": 939,
+          "sha256": "4acc5d059c14183b4ea4146b32072f94e25ad1610e484d1e34e04efe9c239b00"
+        },
+        {
+          "start": 166907248,
+          "stop_exclusive": 167234928,
+          "rows": 947,
+          "sha256": "e41d0af41c8fad1894e82eada20959e51a0dad60234a02fd5b1c8ad30aacf409"
+        },
+        {
+          "start": 169237433,
+          "stop_exclusive": 169565113,
+          "rows": 902,
+          "sha256": "30f86aa4cb1079c441eb3538af54ada0ae04a9688a9c493a4978b39cef0a88d2"
+        },
+        {
+          "start": 177946762,
+          "stop_exclusive": 178274442,
+          "rows": 937,
+          "sha256": "a63cb1c3c0f3cb72faebdf4a3ec352e3494bd0f5b6b73072a29e78f8dc169764"
+        },
+        {
+          "start": 186718135,
+          "stop_exclusive": 187045815,
+          "rows": 983,
+          "sha256": "64dd127528ed2f94bc812a451afe4b8376da80d4c20a484130c3b2b2442fa6a0"
+        },
+        {
+          "start": 195731496,
+          "stop_exclusive": 196059176,
+          "rows": 977,
+          "sha256": "e3a795266ccae91ca8d2c0fe98ef2aa543eb885cf1019be223c926e49817def5"
+        },
+        {
+          "start": 202378766,
+          "stop_exclusive": 202706446,
+          "rows": 977,
+          "sha256": "375451ad5b33c979b0677419a1adb8617e4e0d8e8365ae74b5a1b8f37ed8bd32"
+        },
+        {
+          "start": 207693671,
+          "stop_exclusive": 208021351,
+          "rows": 968,
+          "sha256": "d4b6ba5414bee16063392abf18a45efe642ad38d7e42a360c9ad4814dc913451"
+        },
+        {
+          "start": 214995905,
+          "stop_exclusive": 215323585,
+          "rows": 1022,
+          "sha256": "65fb17d3bba37c009062f7d9b5e568e4845ec7fc5f3734fd9b2add30a8e9d3a8"
+        },
+        {
+          "start": 225335916,
+          "stop_exclusive": 225663596,
+          "rows": 975,
+          "sha256": "90241037adbeaaee2f20022bf43c42dceba3f83e275d9b0239a3b34d134917c5"
+        },
+        {
+          "start": 231489020,
+          "stop_exclusive": 231816700,
+          "rows": 992,
+          "sha256": "a1c72dc95555d6ffbf0c2ffb5b6f518789978302b016a08340703d38db21528c"
+        },
+        {
+          "start": 238306277,
+          "stop_exclusive": 238633957,
+          "rows": 956,
+          "sha256": "f6f8df8fa7204e05fc9e3514c75522884f3767b472378a37889bd6ec301af100"
+        },
+        {
+          "start": 242928483,
+          "stop_exclusive": 243256163,
+          "rows": 944,
+          "sha256": "1a8fe293d23b3e9d2141b04d717be3ef0be2221cb4c4b6bbaab1ccbbb16e047d"
+        },
+        {
+          "start": 256494948,
+          "stop_exclusive": 256822628,
+          "rows": 999,
+          "sha256": "d44cf6ffa131943dd2974f6a426e28e8ba05ee8fd6974ba74da2fbaed1989a90"
+        },
+        {
+          "start": 260296087,
+          "stop_exclusive": 260623767,
+          "rows": 1017,
+          "sha256": "4c06b651acaa78e870b295a98118a11dad320839c33d50da5e3e0820ed2fbb96"
+        },
+        {
+          "start": 270248502,
+          "stop_exclusive": 270576182,
+          "rows": 937,
+          "sha256": "d51b749ce792dc5ab32808511a78a6fe58e3792a08b005d5677eb2e68bb4af77"
+        },
+        {
+          "start": 272577092,
+          "stop_exclusive": 272904772,
+          "rows": 1029,
+          "sha256": "ddaa247d3e3d03b891b185920ae31dfcba18978e43bd7f91c4186e41055eddce"
+        },
+        {
+          "start": 281330322,
+          "stop_exclusive": 281658002,
+          "rows": 1006,
+          "sha256": "f0c60e64ae7f277ec403b9fe81fade067f7740e2a36fb689d9726ede7d73d307"
+        },
+        {
+          "start": 293015887,
+          "stop_exclusive": 293343567,
+          "rows": 1020,
+          "sha256": "cd7103297a7eebc2ec874c5fd4e093b69af16212226845e0e11b021a04458e9a"
+        },
+        {
+          "start": 296642392,
+          "stop_exclusive": 296970072,
+          "rows": 809,
+          "sha256": "558c9c2bbcd91f6262560e1e879be231254f5259c202911fce8c982ec51d0cb4"
+        },
+        {
+          "start": 301756459,
+          "stop_exclusive": 302084139,
+          "rows": 958,
+          "sha256": "4927b5804a2b5bc619de941ef78418ef83d2aae4ec850f90376ff9256cf76d93"
+        },
+        {
+          "start": 311489567,
+          "stop_exclusive": 311817247,
+          "rows": 822,
+          "sha256": "669adac6a64682af898edeb34e104e3bbff0c2c4634cb98e99fb23cf49389126"
+        },
+        {
+          "start": 321867288,
+          "stop_exclusive": 322194968,
+          "rows": 798,
+          "sha256": "62bbfd10bf12d583a06194def22a210c9b894f8a9e31a2a56bb65829a3be4c29"
+        },
+        {
+          "start": 323017883,
+          "stop_exclusive": 323345563,
+          "rows": 809,
+          "sha256": "b4374a66e70f391d50b0ffc02947a709534c6b65ccb0467a8b8e21e8871ec58b"
+        },
+        {
+          "start": 335090504,
+          "stop_exclusive": 335418184,
+          "rows": 995,
+          "sha256": "05cc82975702438bb5ab367e59f4f6d68f2625dac1d25fa3ffa264bb7d236e1a"
+        },
+        {
+          "start": 342466888,
+          "stop_exclusive": 342794568,
+          "rows": 841,
+          "sha256": "648c8fce476204e20312fd528219ba960abb22ed3d2c37a01f3f855b47791f26"
+        },
+        {
+          "start": 349706771,
+          "stop_exclusive": 350034451,
+          "rows": 903,
+          "sha256": "9a748b3958161b9ccc4c54c9b292397d6bfab0d38c73e73ac1db83a417cfe035"
+        }
+      ],
+      "rows": 46532
+    },
+    {
+      "source": "https://cse-cic-ids2018.s3.ca-central-1.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+      "etag": "\"e68ef27c09c98ba91fe3c6b1108a18b9-20\"",
+      "original_bytes": 333723605,
+      "filename": "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+      "sha256": "b10bc92d996e7796443b2f2e21688951a88a94feba2bf47fa01a4c093dda94b0",
+      "windows": [
+        {
+          "start": 2664026,
+          "stop_exclusive": 2991706,
+          "rows": 1415,
+          "sha256": "e121a013dd9d39c13dace7ec4b8a34f0552cbe69ce7a3630539cb1eb23a02e61"
+        },
+        {
+          "start": 8748186,
+          "stop_exclusive": 9075866,
+          "rows": 1411,
+          "sha256": "c8fc1a963db1955ef3c5c2c9ef5fda21cf84674a52ed6b47d9f37e1bf60f4298"
+        },
+        {
+          "start": 18469658,
+          "stop_exclusive": 18797338,
+          "rows": 1412,
+          "sha256": "4fe7753ac2453079cddca6225ad5d44dda11a0c146c1f5b9971282334ca253fd"
+        },
+        {
+          "start": 23822539,
+          "stop_exclusive": 24150219,
+          "rows": 1011,
+          "sha256": "b644d988426c8d530df0928e683b28d31c12d9de6abdc665475146d5708e03fc"
+        },
+        {
+          "start": 29632898,
+          "stop_exclusive": 29960578,
+          "rows": 1006,
+          "sha256": "bdbbd4ffba62c17be4fd25360806764dd7bae02d4f38d13bc1003b9d023d8da0"
+        },
+        {
+          "start": 40945967,
+          "stop_exclusive": 41273647,
+          "rows": 981,
+          "sha256": "43ce6560a9451e65acb2dca8aa19f329b13df34430b7ca2911906a54bb567629"
+        },
+        {
+          "start": 48326906,
+          "stop_exclusive": 48654586,
+          "rows": 977,
+          "sha256": "012b888085ed1ab7f4b614c0fb5283c2c43a1607c361da0dd8918ba8e7c5ea77"
+        },
+        {
+          "start": 50793328,
+          "stop_exclusive": 51121008,
+          "rows": 963,
+          "sha256": "6457caa84233cd9191d309f5aeb924d780f4ec1537f199267dab83db0e0831ba"
+        },
+        {
+          "start": 59053711,
+          "stop_exclusive": 59381391,
+          "rows": 978,
+          "sha256": "309a9a0db3c0500296432b7c4f2a5c844470efad8be931111e74323d5160fc8a"
+        },
+        {
+          "start": 64759668,
+          "stop_exclusive": 65087348,
+          "rows": 964,
+          "sha256": "7fb7f6fc4fdce5428cb3bf14888f92e14b044d93fb85ed5ef4e03836cb6b2e0c"
+        },
+        {
+          "start": 72291459,
+          "stop_exclusive": 72619139,
+          "rows": 973,
+          "sha256": "fbbea914e7bc02cc9b15198a49c5a96ac0ab800b9fcf37118c4435b79df4ce21"
+        },
+        {
+          "start": 81606741,
+          "stop_exclusive": 81934421,
+          "rows": 997,
+          "sha256": "aa480a6aebc18bc1fbb9679d13e1dd0032960d7458cbc28389fbc902e8e1ea26"
+        },
+        {
+          "start": 87737971,
+          "stop_exclusive": 88065651,
+          "rows": 1013,
+          "sha256": "249567fcb0149203f32ad1e7b1387b5736e94c11a5c1ce81650424720024ae39"
+        },
+        {
+          "start": 95437670,
+          "stop_exclusive": 95765350,
+          "rows": 986,
+          "sha256": "35f3835fa4758d2bda08bc662c477167a9b06f43acfd5e9e32d06ee88e627d74"
+        },
+        {
+          "start": 97857525,
+          "stop_exclusive": 98185205,
+          "rows": 979,
+          "sha256": "c77cdfdec9d8680de47f3ae1c240c86b8d1de444217f22cc8e047614924364bc"
+        },
+        {
+          "start": 104463660,
+          "stop_exclusive": 104791340,
+          "rows": 985,
+          "sha256": "8d4f935e68d3445277a90b58fe5d2da5c275f95079136c679bafd2e5e7b4c48d"
+        },
+        {
+          "start": 111549117,
+          "stop_exclusive": 111876797,
+          "rows": 961,
+          "sha256": "c28258c1620bca0e202237ee4bedc53c5e94d40bc7263eca249addec660f1286"
+        },
+        {
+          "start": 120549322,
+          "stop_exclusive": 120877002,
+          "rows": 990,
+          "sha256": "a83d6163633f4e373dc82e18b63ff560ecd9e7c5a24be435e60a531324887507"
+        },
+        {
+          "start": 127269241,
+          "stop_exclusive": 127596921,
+          "rows": 982,
+          "sha256": "822ca09f2fbbca3eae97a05660fe886bdb472caa812f13d237a683c2eb8d72c3"
+        },
+        {
+          "start": 137372908,
+          "stop_exclusive": 137700588,
+          "rows": 974,
+          "sha256": "39c441b5a4c529082cd77ed2d6b7e95d44b141e2fac396885561e5efb1cb140a"
+        },
+        {
+          "start": 142507292,
+          "stop_exclusive": 142834972,
+          "rows": 960,
+          "sha256": "65e7a7fd84838388b4b52cef12d573339e83375fd9bc92040613a5a2131e804f"
+        },
+        {
+          "start": 148654538,
+          "stop_exclusive": 148982218,
+          "rows": 983,
+          "sha256": "52bedadeccaeade87d6a605c73a8504eea38298866a2df603c37c303585a11b9"
+        },
+        {
+          "start": 157189832,
+          "stop_exclusive": 157517512,
+          "rows": 980,
+          "sha256": "45fc5c17c8bad6b7bd4b126b9aaebccd77cb1b33451e72f4f851c53efa55c3fa"
+        },
+        {
+          "start": 165165868,
+          "stop_exclusive": 165493548,
+          "rows": 995,
+          "sha256": "b5c71f637622b44e1b888a1511d9c8813525d4e4c91be20458861c7947c05a81"
+        },
+        {
+          "start": 169216007,
+          "stop_exclusive": 169543687,
+          "rows": 986,
+          "sha256": "9e716a6ea1514e89efe44b04b32ed4598747042abf1e5abbe5b01b642612ab66"
+        },
+        {
+          "start": 178682397,
+          "stop_exclusive": 179010077,
+          "rows": 996,
+          "sha256": "df98147e9cf4d529b6d9590b388570d81a2f50a19a9a5bd2c08b80224e040222"
+        },
+        {
+          "start": 181445188,
+          "stop_exclusive": 181772868,
+          "rows": 956,
+          "sha256": "f43a6aa453810b2578e9ef8a14989df37c4835381fa218e40ce1650c61acd39d"
+        },
+        {
+          "start": 190555941,
+          "stop_exclusive": 190883621,
+          "rows": 1003,
+          "sha256": "b10a0688af06ecfa9276d3bfbcff3433808264b007e15cfa38c397a3fbd688ac"
+        },
+        {
+          "start": 195013375,
+          "stop_exclusive": 195341055,
+          "rows": 996,
+          "sha256": "0967eb8e346d96a7c4e67e3954177ae88c50a2ad910b74df5a509fa7aaaffbf3"
+        },
+        {
+          "start": 204280159,
+          "stop_exclusive": 204607839,
+          "rows": 1018,
+          "sha256": "a6aa85481c970405337d33b2ad3ac7c7c3dc012bcc14b67bbf7e3c26d326c4d5"
+        },
+        {
+          "start": 214505714,
+          "stop_exclusive": 214833394,
+          "rows": 1003,
+          "sha256": "aac530f966e7c66457e9fe0a9fff004a5df484c7d3322a4b32f710687b87624b"
+        },
+        {
+          "start": 217482452,
+          "stop_exclusive": 217810132,
+          "rows": 1009,
+          "sha256": "31696d64ce26742b3ac8c2a3b7a526bee0624c3e056f058919cc1141a26fc385"
+        },
+        {
+          "start": 223657589,
+          "stop_exclusive": 223985269,
+          "rows": 1004,
+          "sha256": "28b673a096961473fccb6ac613dfa9bf90c1bceba3737d2e2d400d7736fae9c1"
+        },
+        {
+          "start": 230487468,
+          "stop_exclusive": 230815148,
+          "rows": 1009,
+          "sha256": "c5c881d84b6b53ce7865e79b0032a5a736563293227b3da8fae5b848626f072a"
+        },
+        {
+          "start": 241610763,
+          "stop_exclusive": 241938443,
+          "rows": 980,
+          "sha256": "ffc2b9227fc25ced005bd8cebe0893c2ed998777626505e9ff9b007eb3c30ad5"
+        },
+        {
+          "start": 249504607,
+          "stop_exclusive": 249832287,
+          "rows": 993,
+          "sha256": "7d55575661390d1c0bb3ba14ced59956267102a9a9c5cc046077bb6d9ac17805"
+        },
+        {
+          "start": 253325806,
+          "stop_exclusive": 253653486,
+          "rows": 965,
+          "sha256": "6bfc80b2ec4381eafac49bcc18551db1a6ff0f2a28bde1220ce9820a5a441604"
+        },
+        {
+          "start": 262156747,
+          "stop_exclusive": 262484427,
+          "rows": 992,
+          "sha256": "f61674b5d3629e8426602fd285cc704698c8eb6880f05bd913a7cdb58510f2ef"
+        },
+        {
+          "start": 269811807,
+          "stop_exclusive": 270139487,
+          "rows": 979,
+          "sha256": "5c10fc7362a8d96dd304882f07545daba9bef5689778a204532f27006b01d16c"
+        },
+        {
+          "start": 275131713,
+          "stop_exclusive": 275459393,
+          "rows": 1000,
+          "sha256": "11edb2962146a8a5809ebcd0a39575f0512e746689fcc8087405100536f99852"
+        },
+        {
+          "start": 283918257,
+          "stop_exclusive": 284245937,
+          "rows": 984,
+          "sha256": "f03587ab43e3dabe7b979297ed5e3ac772890498c8299a18faf230916e9e1dd2"
+        },
+        {
+          "start": 290793666,
+          "stop_exclusive": 291121346,
+          "rows": 961,
+          "sha256": "fae9dd3d6d310901eb1331f1dd0b483548b8afd26020458c4478af20b8d3ce08"
+        },
+        {
+          "start": 296942409,
+          "stop_exclusive": 297270089,
+          "rows": 986,
+          "sha256": "cd5faf29f8ecd741d9afe665f62f5f94ce4d03cffb26a4bcea1ac3a80d3db911"
+        },
+        {
+          "start": 304625612,
+          "stop_exclusive": 304953292,
+          "rows": 985,
+          "sha256": "b392161ed9221e0ed3ce3668d3500f59c5d17faadafb66255220e03eb7358098"
+        },
+        {
+          "start": 308902275,
+          "stop_exclusive": 309229955,
+          "rows": 981,
+          "sha256": "c7c22db28fdae2c269c5ce3c4b0bd7e967971d6833004db84031ef7b37735b61"
+        },
+        {
+          "start": 316697772,
+          "stop_exclusive": 317025452,
+          "rows": 984,
+          "sha256": "ca32ffe18f35cb464a4b7a689d74e68bbb18d21d9ac951776d33af5b9d57a049"
+        },
+        {
+          "start": 325444867,
+          "stop_exclusive": 325772547,
+          "rows": 1415,
+          "sha256": "a86296537b8a6b5631a01f16aee39a51559c377d61eade90696fc0bea285ca26"
+        },
+        {
+          "start": 329707241,
+          "stop_exclusive": 330034921,
+          "rows": 1415,
+          "sha256": "1efaeee4b812353ba0e4cd7d664a26674ddf22804f14bad261a071b7a3b27ce9"
+        }
+      ],
+      "rows": 49476
+    },
+    {
+      "source": "https://cse-cic-ids2018.s3.ca-central-1.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv",
+      "etag": "\"472d63fb3c1285ce2f1e25617ba8cba5-23\"",
+      "original_bytes": 382840456,
+      "filename": "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv",
+      "sha256": "ca0f32cacdec062ffabf707f502148f894439c65de348b45fe490219354e2e4c",
+      "windows": [
+        {
+          "start": 854170,
+          "stop_exclusive": 1181850,
+          "rows": 1029,
+          "sha256": "07da2cfb97e1ba199f5fbf83bf85cb4405a164d54e4cc2d14d66b4cfaea4e64f"
+        },
+        {
+          "start": 10814020,
+          "stop_exclusive": 11141700,
+          "rows": 851,
+          "sha256": "012ab7b479dbccd628fb983352e6497023e88cec02adef93f5d4fa5be1cb21dc"
+        },
+        {
+          "start": 23043900,
+          "stop_exclusive": 23371580,
+          "rows": 882,
+          "sha256": "343c5a6caf7af6a1a136f713be870b8975616f8bd400b26d835b17ec511a9237"
+        },
+        {
+          "start": 27606343,
+          "stop_exclusive": 27934023,
+          "rows": 842,
+          "sha256": "ff4857056c25704b3ace21891f72889980a40028c60296a5e2cacf9348131890"
+        },
+        {
+          "start": 33502121,
+          "stop_exclusive": 33829801,
+          "rows": 1037,
+          "sha256": "8c350c832fcd8ac0d3400c716113a0a5bbb489677cabb66f8a1dfa3d61d00296"
+        },
+        {
+          "start": 41675361,
+          "stop_exclusive": 42003041,
+          "rows": 929,
+          "sha256": "50554462425ad5581ce96a2ac5c8731688186a5abd554f31232922f8aab44f36"
+        },
+        {
+          "start": 48800309,
+          "stop_exclusive": 49127989,
+          "rows": 983,
+          "sha256": "02830632c85cc3328b6c41faeeef3295a12c484c03d01b03f99ea1f550492237"
+        },
+        {
+          "start": 62235879,
+          "stop_exclusive": 62563559,
+          "rows": 867,
+          "sha256": "01be011f9a0f2124140d9af3fd2c29a29af131a36b04376f9e70ca306d5d65f7"
+        },
+        {
+          "start": 65859575,
+          "stop_exclusive": 66187255,
+          "rows": 790,
+          "sha256": "9efe77503da9c2f607bb5264209879878c4d88d7602eea57e0ca40b1d0c8cf65"
+        },
+        {
+          "start": 73965938,
+          "stop_exclusive": 74293618,
+          "rows": 852,
+          "sha256": "647ff0ec70eae749316e2d0a5259c889f6cd206ba05b237a8c423b26ed6e6b8e"
+        },
+        {
+          "start": 82458864,
+          "stop_exclusive": 82786544,
+          "rows": 735,
+          "sha256": "f935f9e180f0f56a65a18c6b276da241c66d7d0639ed8339367d8c8857b8aba3"
+        },
+        {
+          "start": 88274624,
+          "stop_exclusive": 88602304,
+          "rows": 921,
+          "sha256": "55f7372ab7f12260443c7b024c4dc1f1cd465041a20ec19fee9df9c70525a698"
+        },
+        {
+          "start": 101556782,
+          "stop_exclusive": 101884462,
+          "rows": 778,
+          "sha256": "a589f22bd030949aac2bf03067d15e1ae85c736e294819b2ba09b0f7873222e8"
+        },
+        {
+          "start": 108271799,
+          "stop_exclusive": 108599479,
+          "rows": 866,
+          "sha256": "31a22fb5cf0a8430fd294c46e0b33e6be014201b3f12a48a8d2a51efd9115e2a"
+        },
+        {
+          "start": 113843495,
+          "stop_exclusive": 114171175,
+          "rows": 795,
+          "sha256": "6f8e9bd900062272f8a319c3a4681b259291fe202dcc1ff8fe7b6ee5841fc4b5"
+        },
+        {
+          "start": 125684875,
+          "stop_exclusive": 126012555,
+          "rows": 709,
+          "sha256": "da0597daf24dd5ce03dd31b93f5ab4e90374377c2181b0099b6649adfdc14c8e"
+        },
+        {
+          "start": 129612280,
+          "stop_exclusive": 129939960,
+          "rows": 863,
+          "sha256": "b12a9f3fcdba274875f48908ce5748e5dd3f1b6b16181db608ac3b6e59f03637"
+        },
+        {
+          "start": 136568610,
+          "stop_exclusive": 136896290,
+          "rows": 727,
+          "sha256": "d6eb65dee64baec331b7448a7028922bedc067d8f3e3e1cbef332ffbc6145acb"
+        },
+        {
+          "start": 148007564,
+          "stop_exclusive": 148335244,
+          "rows": 1004,
+          "sha256": "3238e2b287003358055b83e932c0b4eaff408328f19afec789a008f1de128fb3"
+        },
+        {
+          "start": 156045026,
+          "stop_exclusive": 156372706,
+          "rows": 969,
+          "sha256": "3cf0b77f4772eb59f2390117a9bc9073a73b2c5fec89d2e522927c478036dd48"
+        },
+        {
+          "start": 165971573,
+          "stop_exclusive": 166299253,
+          "rows": 895,
+          "sha256": "df5d25be0a4701c64f726f960147009d3bffe715732eaab09e6b51044e69a33f"
+        },
+        {
+          "start": 174309536,
+          "stop_exclusive": 174637216,
+          "rows": 969,
+          "sha256": "745552d9af43a6579160691304aca737f15be1996c2bd59ebb590357ec68fa48"
+        },
+        {
+          "start": 181537263,
+          "stop_exclusive": 181864943,
+          "rows": 870,
+          "sha256": "5df053934584df516406ab24699f883cc7a148946c0a42ff7d0a844d4164500a"
+        },
+        {
+          "start": 186847910,
+          "stop_exclusive": 187175590,
+          "rows": 807,
+          "sha256": "619e309ccba1cdbadebd5646b535034c286fa6b450d59dbcbf1b6b0c06977d35"
+        },
+        {
+          "start": 197324515,
+          "stop_exclusive": 197652195,
+          "rows": 992,
+          "sha256": "e6b4aab90a07cfac0cffb3cbafb6faa90d5e13623539e2c829673917011d632b"
+        },
+        {
+          "start": 202748204,
+          "stop_exclusive": 203075884,
+          "rows": 931,
+          "sha256": "3c64ef1666fb5cb3b1e04177702cde7de0ee0e1c0994e5626b5ebc7ca18052c2"
+        },
+        {
+          "start": 207383679,
+          "stop_exclusive": 207711359,
+          "rows": 736,
+          "sha256": "017551c0d18e8d769fc4e15bbc6cdc41ce797a25118059cbb54a6c989d74606c"
+        },
+        {
+          "start": 220547592,
+          "stop_exclusive": 220875272,
+          "rows": 788,
+          "sha256": "4d3d80cf544e546d93553d7afb61269944b505b419ba68923961529584829e39"
+        },
+        {
+          "start": 227208556,
+          "stop_exclusive": 227536236,
+          "rows": 840,
+          "sha256": "7191c26494d8067b20463eaaa2bd3bf948eba6717b57ebc05e138e1e361937c8"
+        },
+        {
+          "start": 236376608,
+          "stop_exclusive": 236704288,
+          "rows": 940,
+          "sha256": "87a24e3b048dd89fd3843daac18baed59c4021404b9307392686bf59c5e71502"
+        },
+        {
+          "start": 244805244,
+          "stop_exclusive": 245132924,
+          "rows": 684,
+          "sha256": "c61526b8dacb21a16987fb73a13b9f45620a6bab4d04ca61b2f0b46e6b818170"
+        },
+        {
+          "start": 252457176,
+          "stop_exclusive": 252784856,
+          "rows": 864,
+          "sha256": "0f817329faca442a39350a5e0832354ee7d0b0d9bf2fa2c3dbf96b1b91598694"
+        },
+        {
+          "start": 260049519,
+          "stop_exclusive": 260377199,
+          "rows": 842,
+          "sha256": "63e01410e35ed2bd8ff9c4cd111f90b611e66a940f06f6c9605bc1687ce2dc96"
+        },
+        {
+          "start": 269702295,
+          "stop_exclusive": 270029975,
+          "rows": 814,
+          "sha256": "c1f071cec0497ca09af4280698948fe87465ae4d443c4ce9e0f4dd8aee3d7865"
+        },
+        {
+          "start": 278204649,
+          "stop_exclusive": 278532329,
+          "rows": 989,
+          "sha256": "dc38da30ecd9d8dd8e3fae54981715df2d2fcbc717f3010ed63dcd6509e1c966"
+        },
+        {
+          "start": 283752520,
+          "stop_exclusive": 284080200,
+          "rows": 811,
+          "sha256": "b1e64fc04f372b000205d44712c9a52f0b38faed041946ac6702850f5cb9479a"
+        },
+        {
+          "start": 290310670,
+          "stop_exclusive": 290638350,
+          "rows": 882,
+          "sha256": "b5c29c069a106951cda41c21539658e9c0858cf3e1d067a73e1d260f6ebad649"
+        },
+        {
+          "start": 300138605,
+          "stop_exclusive": 300466285,
+          "rows": 906,
+          "sha256": "bb2a8925a815d72a041dd8464a03e9128d13bc7e612b0f4285847e9d934cf075"
+        },
+        {
+          "start": 305624135,
+          "stop_exclusive": 305951815,
+          "rows": 732,
+          "sha256": "ca912292002c7945f63ddff4ade7936f9b483a556e8ce202f395bda661467524"
+        },
+        {
+          "start": 315042062,
+          "stop_exclusive": 315369742,
+          "rows": 766,
+          "sha256": "3d77557700387ffb869d19ff2169fb96a332227118d4fe9a12712c8b41b1b14b"
+        },
+        {
+          "start": 322523710,
+          "stop_exclusive": 322851390,
+          "rows": 874,
+          "sha256": "430492f2f979aa08bc5826ead3abc8174fc32fd7af830a7671f023252bae476c"
+        },
+        {
+          "start": 333102336,
+          "stop_exclusive": 333430016,
+          "rows": 998,
+          "sha256": "5d0e7da2de3ed74b100c00bb50b39fc06679e94d81ec0b19765a033ac1863438"
+        },
+        {
+          "start": 335685699,
+          "stop_exclusive": 336013379,
+          "rows": 1017,
+          "sha256": "a6508dbcbc211cbfab47cf8b5acf09106cb9f22f896d515ee1a2452c318dd84f"
+        },
+        {
+          "start": 343201284,
+          "stop_exclusive": 343528964,
+          "rows": 807,
+          "sha256": "2d6f0d5bf160614f4c1a93edc067be805061fe3549c5431b2a42e100761126e1"
+        },
+        {
+          "start": 357658898,
+          "stop_exclusive": 357986578,
+          "rows": 850,
+          "sha256": "fd15f3d337541f8dc037a947a360e87bf83824682604fd15bcbec6c40b551cac"
+        },
+        {
+          "start": 362819183,
+          "stop_exclusive": 363146863,
+          "rows": 856,
+          "sha256": "f71a8bca279d481f0c9bc472226b08c21bcf218168608f587b2838425c44d2a1"
+        },
+        {
+          "start": 372171168,
+          "stop_exclusive": 372498848,
+          "rows": 1019,
+          "sha256": "82a30e1b184b80a97875674c3e8cebd9a4f365ef7c8045ea52aa17db7c0e376f"
+        },
+        {
+          "start": 381999429,
+          "stop_exclusive": 382327109,
+          "rows": 1029,
+          "sha256": "7f907a8c06effb3d9fb41413eb6bf33f8c5957ef490bfb23bf8443627078398a"
+        }
+      ],
+      "rows": 41937
+    },
+    {
+      "source": "https://cse-cic-ids2018.s3.ca-central-1.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+      "etag": "\"49075d3ee07bcd47e1aae3f059953799-242\"",
+      "original_bytes": 4054925350,
+      "filename": "Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+      "sha256": "cdde2f7ab4a7d785a309ed18548dcf8605830578cedeeb91a566d9c9229d65f9",
+      "windows": [
+        {
+          "start": 54410911,
+          "stop_exclusive": 54738591,
+          "rows": 688,
+          "sha256": "b1b27bca37e81aebe6c06493bb0155ab4c0cafa8320336cf5c19039ebe1de2eb"
+        },
+        {
+          "start": 116382844,
+          "stop_exclusive": 116710524,
+          "rows": 776,
+          "sha256": "448b814784ef12d67c214ae94daf0789166433f2c341abe24024cead531ab1c9"
+        },
+        {
+          "start": 250360164,
+          "stop_exclusive": 250687844,
+          "rows": 662,
+          "sha256": "dcba3c2d4831336f6ef3124b80a8a68a3b54308f5b27b76852bb60527f1f1b35"
+        },
+        {
+          "start": 267790761,
+          "stop_exclusive": 268118441,
+          "rows": 624,
+          "sha256": "ac1451516fb81d650438cc6a8f29f07af758c7adb0fefca10d75a84802d5acac"
+        },
+        {
+          "start": 386700415,
+          "stop_exclusive": 387028095,
+          "rows": 635,
+          "sha256": "ce5f90039d321e08f1509b5c6e82d3c72206b53aa2c506b4745481bacd24fb0b"
+        },
+        {
+          "start": 492289587,
+          "stop_exclusive": 492617267,
+          "rows": 648,
+          "sha256": "8c6aed8ad650750c4dc1771a917ef16a792e947b0c3fb4829bc5c98372e58c73"
+        },
+        {
+          "start": 558045911,
+          "stop_exclusive": 558373591,
+          "rows": 587,
+          "sha256": "8dd198ad1da7a136e8eedec28400b177408cee0b5c4efe3436040b370e74594c"
+        },
+        {
+          "start": 644132981,
+          "stop_exclusive": 644460661,
+          "rows": 622,
+          "sha256": "965c2caf8d14a0e9a1cf463be13a6cb956d41da916b776afb544b08c180c7a6b"
+        },
+        {
+          "start": 708367955,
+          "stop_exclusive": 708695635,
+          "rows": 671,
+          "sha256": "029f3716c8034b2a0b56a1dd9100263499f77a647b84c075aa4a93dbabffb721"
+        },
+        {
+          "start": 775592367,
+          "stop_exclusive": 775920047,
+          "rows": 624,
+          "sha256": "a1ffd0cd4966bdce6e5d8e9bf5ffbe03a385fc8e796d2c11312e7b04ee57403f"
+        },
+        {
+          "start": 890289194,
+          "stop_exclusive": 890616874,
+          "rows": 667,
+          "sha256": "2dbd5c678b2daa7fb74a78bf2cedece86777865c755a4438fa5148d751c1268b"
+        },
+        {
+          "start": 1005906893,
+          "stop_exclusive": 1006234573,
+          "rows": 578,
+          "sha256": "b72d3e84294973da1b8ef3ea03d1412ebdba8ccdfaa79cb41d05ed51e8965fb9"
+        },
+        {
+          "start": 1037224776,
+          "stop_exclusive": 1037552456,
+          "rows": 633,
+          "sha256": "633334d4271ba33fd2d303859ee9df5a23ca7b64da92233e8a09c40de76283ae"
+        },
+        {
+          "start": 1101430850,
+          "stop_exclusive": 1101758530,
+          "rows": 607,
+          "sha256": "7453ae70d1cb02843cf2769a2d7fee48260d5efcfee11bddadbc13835f5c4fcd"
+        },
+        {
+          "start": 1266770461,
+          "stop_exclusive": 1267098141,
+          "rows": 678,
+          "sha256": "2274bafd1de259edbad6693d9a69bc03f6f06b3adcbdab29374a1b34e906d99f"
+        },
+        {
+          "start": 1306940682,
+          "stop_exclusive": 1307268362,
+          "rows": 693,
+          "sha256": "147f534eec04170f648bef0a7ac98eaacb5f7176afcf0a68ac729a8e4e5ad534"
+        },
+        {
+          "start": 1355145717,
+          "stop_exclusive": 1355473397,
+          "rows": 623,
+          "sha256": "4b5def1b4454168a320c43f9838efb55ca107c8c35c95ec89de2041deab66728"
+        },
+        {
+          "start": 1485731114,
+          "stop_exclusive": 1486058794,
+          "rows": 604,
+          "sha256": "621daf1ea2f31f14f83723f1696d9919b86020f65631bb0c04479f6c6044ce4c"
+        },
+        {
+          "start": 1585660607,
+          "stop_exclusive": 1585988287,
+          "rows": 675,
+          "sha256": "7a0671822d7fa643c7bf0cce1836f6ef7fd3475e7b6d05ab05698205694a690d"
+        },
+        {
+          "start": 1662751098,
+          "stop_exclusive": 1663078778,
+          "rows": 634,
+          "sha256": "7cba858b9adad9a6563975b16c60dfdc10348b61da70783ecb716c93c3352806"
+        },
+        {
+          "start": 1704051636,
+          "stop_exclusive": 1704379316,
+          "rows": 603,
+          "sha256": "47d27f4596bce0476b9f80134b8cff6f19e185ca8210671981cf5dbda07ab79d"
+        },
+        {
+          "start": 1830749411,
+          "stop_exclusive": 1831077091,
+          "rows": 680,
+          "sha256": "fc959620a18acb90799019c9fc9b6c591a647009c836d1ecbff213b731d542b4"
+        },
+        {
+          "start": 1890470736,
+          "stop_exclusive": 1890798416,
+          "rows": 606,
+          "sha256": "aa8fdff9476538002aa0fe8b9267ec5861c545c18f48d2059c58bbcfa7153df7"
+        },
+        {
+          "start": 2012628350,
+          "stop_exclusive": 2012956030,
+          "rows": 590,
+          "sha256": "7c330178ba14f52d40e44613caf703768531bd6c076a261bd414482b9e799a89"
+        },
+        {
+          "start": 2106601568,
+          "stop_exclusive": 2106929248,
+          "rows": 655,
+          "sha256": "44cf91db31b84cf059a3e81c6aa8bd7ff08e48cc6f0f8c8a410338b0694373ed"
+        },
+        {
+          "start": 2139948744,
+          "stop_exclusive": 2140276424,
+          "rows": 644,
+          "sha256": "a9c56a70fc497084edb4e53378e689919bbbcdd1b6f398da58c47143260f5985"
+        },
+        {
+          "start": 2202627134,
+          "stop_exclusive": 2202954814,
+          "rows": 618,
+          "sha256": "2213869067db816dd9f7a3cea5f725150d0c42d7f2a315f2bde01f51a6d7078b"
+        },
+        {
+          "start": 2307904483,
+          "stop_exclusive": 2308232163,
+          "rows": 581,
+          "sha256": "5dc68abb788f5dce5ef6cbca4bf8ae8f1b524bf640d1e493ddeb16e42bbbbcec"
+        },
+        {
+          "start": 2411892151,
+          "stop_exclusive": 2412219831,
+          "rows": 666,
+          "sha256": "af32a21420a34d0a4239bc558724682723c8483e7f7a273ab906ce947a7bcd97"
+        },
+        {
+          "start": 2476514063,
+          "stop_exclusive": 2476841743,
+          "rows": 660,
+          "sha256": "6a80e9d5a4d1526d03575449007ccc5e02df0991afe26023b40e37d2e25dcfd4"
+        },
+        {
+          "start": 2538356638,
+          "stop_exclusive": 2538684318,
+          "rows": 669,
+          "sha256": "e8e32fcf2438143fa78afdef021e76b1066c4ad8be2760ab8ca8604d67270446"
+        },
+        {
+          "start": 2688697988,
+          "stop_exclusive": 2689025668,
+          "rows": 694,
+          "sha256": "9c65728330e04678d1205dee679a89ddb15846d1abe0c69fbc083bb7fb26cb06"
+        },
+        {
+          "start": 2706611392,
+          "stop_exclusive": 2706939072,
+          "rows": 678,
+          "sha256": "534dba16bd3ba6803156320595ffb2979c0b7b0066e6c93e88c8023b2ef4208a"
+        },
+        {
+          "start": 2812347931,
+          "stop_exclusive": 2812675611,
+          "rows": 698,
+          "sha256": "f519b5636019d06e34e497e97b921d84d4c0b2ac1e027d57d2efadbabb580078"
+        },
+        {
+          "start": 2925343290,
+          "stop_exclusive": 2925670970,
+          "rows": 604,
+          "sha256": "b14e560afc6ac9aa4f7ff3f6fc3c2713f9f38a203891291a5263debaa679c42e"
+        },
+        {
+          "start": 2997986358,
+          "stop_exclusive": 2998314038,
+          "rows": 676,
+          "sha256": "37ac5708f69f2c668d607d19be622275156cb2b7a4d9162fea3339ca5a7bfa6a"
+        },
+        {
+          "start": 3102601121,
+          "stop_exclusive": 3102928801,
+          "rows": 678,
+          "sha256": "e5347607412f8de4d2a911fe78a144234c1f96b9107d1e58108834e80cd57f6c"
+        },
+        {
+          "start": 3176801330,
+          "stop_exclusive": 3177129010,
+          "rows": 657,
+          "sha256": "5ffb5fb2b631d66e75f24ac64df6105e58c3e37f1e8b4c1f34af743b119c6af6"
+        },
+        {
+          "start": 3238430645,
+          "stop_exclusive": 3238758325,
+          "rows": 655,
+          "sha256": "d797aba744e8478770be74e2015b04a85cd10c44668e0b6e873454f07f051d6c"
+        },
+        {
+          "start": 3324783899,
+          "stop_exclusive": 3325111579,
+          "rows": 609,
+          "sha256": "dc7f48f169f96d1e2feaf5266e2260a4ad42b61ee172b3c32f04e566c8ef72e1"
+        },
+        {
+          "start": 3460507064,
+          "stop_exclusive": 3460834744,
+          "rows": 642,
+          "sha256": "5a224d453ae5eb47784578bf1d62ac9f6fb0e8d4d01bdba4a88b0e790cd92646"
+        },
+        {
+          "start": 3478063694,
+          "stop_exclusive": 3478391374,
+          "rows": 669,
+          "sha256": "59fee46697e640b0f989948f0d04d83c7bb623fa2f9b8b797bc635abb2c3f2b0"
+        },
+        {
+          "start": 3601724674,
+          "stop_exclusive": 3602052354,
+          "rows": 588,
+          "sha256": "d574f288e9980b182db780f4d2cb327b90224ba415a54ad2cd60af4f531a1459"
+        },
+        {
+          "start": 3691081800,
+          "stop_exclusive": 3691409480,
+          "rows": 558,
+          "sha256": "50e2f9dff7899f2353e2e96c3e268996c6d46c5cca24a87dce280abfb9c35117"
+        },
+        {
+          "start": 3767248692,
+          "stop_exclusive": 3767576372,
+          "rows": 670,
+          "sha256": "bab34000583f14885f4aa48db06dd27115e399bff50efd1a36783d0c6d4a067c"
+        },
+        {
+          "start": 3820940234,
+          "stop_exclusive": 3821267914,
+          "rows": 595,
+          "sha256": "611a47c42488dd23a17c263689fc33f2403589ca290d8b3e7a4dd5cd0df2920f"
+        },
+        {
+          "start": 3958994314,
+          "stop_exclusive": 3959321994,
+          "rows": 643,
+          "sha256": "e35d288fc2edb5fc3a3c7cdab90482c156c8377560e3137e0c8ecba1f5e268c5"
+        },
+        {
+          "start": 4036997523,
+          "stop_exclusive": 4037325203,
+          "rows": 699,
+          "sha256": "9ff7df77202823b16196dbf227fa832aa322607ae949600a5ba11c222e8a907e"
+        }
+      ],
+      "rows": 30914
+    },
+    {
+      "source": "https://cse-cic-ids2018.s3.ca-central-1.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+      "etag": "\"5889e4b7e0a421070747a2441a2772d7-7\"",
+      "original_bytes": 107842858,
+      "filename": "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+      "sha256": "d1a91318fe71beac1281cf08ec49dc2f3a8336c8056ec08192c5682f53964ed5",
+      "windows": [
+        {
+          "start": 110356,
+          "stop_exclusive": 438036,
+          "rows": 879,
+          "sha256": "354a6642899ab34524cc113528f3bf07349d6af05dfc2927282272139d466374"
+        },
+        {
+          "start": 3930759,
+          "stop_exclusive": 4258439,
+          "rows": 1005,
+          "sha256": "09c1ec4cc0b30b7d02cab0fa815c4d68cf07054769b92e9bd140d7a6b020a653"
+        },
+        {
+          "start": 5066354,
+          "stop_exclusive": 5394034,
+          "rows": 1004,
+          "sha256": "e1af8c4cd4710afcb74029e7857ad7dbc2870a6879793fe0ae822ef90b291be3"
+        },
+        {
+          "start": 8536263,
+          "stop_exclusive": 8863943,
+          "rows": 918,
+          "sha256": "adc2fcc40c6172a68661c26292da17b325409d75832e302705639c9d786630af"
+        },
+        {
+          "start": 9865420,
+          "stop_exclusive": 10193100,
+          "rows": 986,
+          "sha256": "935583789ea326a16cc4d847a95f6c9e7105cf974a1861ca3474b22f0db9b1ce"
+        },
+        {
+          "start": 13104005,
+          "stop_exclusive": 13431685,
+          "rows": 940,
+          "sha256": "db6225ddc3b712dfdb921e83389fe7fc8949e4fd0b3abe133a02d01ba25c7fb5"
+        },
+        {
+          "start": 15294296,
+          "stop_exclusive": 15621976,
+          "rows": 938,
+          "sha256": "09ccf5546be466d7bc0f76cbd5300c6bbf6446a0c25bd13663f83312a347368e"
+        },
+        {
+          "start": 17037665,
+          "stop_exclusive": 17365345,
+          "rows": 1031,
+          "sha256": "65b456787a8e3d9354bda40cf1c15646d0c89fe8fc3bb3eeac8a7d68cf491f2b"
+        },
+        {
+          "start": 19680590,
+          "stop_exclusive": 20008270,
+          "rows": 1016,
+          "sha256": "2dced64111f504201e90a93df4c49a4c4520422a085275d85b4f9675eab5b4c0"
+        },
+        {
+          "start": 21396280,
+          "stop_exclusive": 21723960,
+          "rows": 891,
+          "sha256": "33be6bf69a2660678c87ff7a27d1192b1ac3f4e1308f03805565751ae3391b14"
+        },
+        {
+          "start": 23185509,
+          "stop_exclusive": 23513189,
+          "rows": 1079,
+          "sha256": "8982c725b099617e07bcdc317cd991c211fa89cadef49a679ca0a2a4f253c2d8"
+        },
+        {
+          "start": 25626767,
+          "stop_exclusive": 25954447,
+          "rows": 1141,
+          "sha256": "252e6f75ee609ff6bba0f1a04d67a5e5cee32c9fa2a964348143f8ffa38cef19"
+        },
+        {
+          "start": 28752076,
+          "stop_exclusive": 29079756,
+          "rows": 1170,
+          "sha256": "d01364d59b6ca9e972c9f75cac7fef659cbcbf33c7b7461b492646bfd5b54688"
+        },
+        {
+          "start": 30729748,
+          "stop_exclusive": 31057428,
+          "rows": 935,
+          "sha256": "860ece98a3e4c179265a36e34e5726abc0dec3c8f64b55178cefd3ff03be2812"
+        },
+        {
+          "start": 32635277,
+          "stop_exclusive": 32962957,
+          "rows": 981,
+          "sha256": "a6a6264bdeef7154e35d13d6b8b5039d323412b940b5c91ba1ed30be62292dd0"
+        },
+        {
+          "start": 34816360,
+          "stop_exclusive": 35144040,
+          "rows": 1019,
+          "sha256": "a2d09922d2ed617502e600cf563b535a986dac2d7a4ab47d63faf9d7accfdc8a"
+        },
+        {
+          "start": 36787086,
+          "stop_exclusive": 37114766,
+          "rows": 971,
+          "sha256": "8c47ee8e00cd20e73e55aec25a883d4985c47e8226a26581abd32d35de7e3cd0"
+        },
+        {
+          "start": 38551547,
+          "stop_exclusive": 38879227,
+          "rows": 917,
+          "sha256": "866d2673a60b21f964c2c19a1a060525321595f7cef9cc5d5cc7dede9c3ddfe5"
+        },
+        {
+          "start": 40464164,
+          "stop_exclusive": 40791844,
+          "rows": 936,
+          "sha256": "0e4e72e7695a9c4a93d75369cbd0c8107a5dc51d653bcbc2eb46fe9340329c3d"
+        },
+        {
+          "start": 43024661,
+          "stop_exclusive": 43352341,
+          "rows": 1307,
+          "sha256": "9ffb9a414a34b045b0fc9f1e3b07e5ee068e38c4187ba90a5fcbd6f1d3d97416"
+        },
+        {
+          "start": 45035025,
+          "stop_exclusive": 45362705,
+          "rows": 1369,
+          "sha256": "79dd0df01ce5c475cd8f349b5f16ecca2a40f0d3ceb4aae93c34843c72634807"
+        },
+        {
+          "start": 48568348,
+          "stop_exclusive": 48896028,
+          "rows": 939,
+          "sha256": "d58bc22e3eb4b4c210cd49753f350fe13fbdd29b1b4b6362976ad01fad499903"
+        },
+        {
+          "start": 50860262,
+          "stop_exclusive": 51187942,
+          "rows": 941,
+          "sha256": "2a7a9761f18def37010b09c61aada6eff561dfacc05f088672f4a22685e835c4"
+        },
+        {
+          "start": 51773963,
+          "stop_exclusive": 52101643,
+          "rows": 986,
+          "sha256": "fe6153c5c65a9313648e7572aabb704b4e0c0126d6c2ece680f4534a667b0eb3"
+        },
+        {
+          "start": 54977396,
+          "stop_exclusive": 55305076,
+          "rows": 963,
+          "sha256": "88a2c2346c1f48d728c52935fcade040c45b1f7e9c88db234ef940834b946a9b"
+        },
+        {
+          "start": 56491215,
+          "stop_exclusive": 56818895,
+          "rows": 947,
+          "sha256": "c1422ca7106468ae19bcacda2ae7244a03627b321c789c6cdf5a8c290368f2e3"
+        },
+        {
+          "start": 58851101,
+          "stop_exclusive": 59178781,
+          "rows": 957,
+          "sha256": "6af471ee6e596ffff16d20e289da2facb6a874dbeb1f16bca2b3655b8ff202c7"
+        },
+        {
+          "start": 61907314,
+          "stop_exclusive": 62234994,
+          "rows": 988,
+          "sha256": "fae5829ba5dde766387b5de73ba6bb9663e12d0ae89a9773f58093ad96c09d65"
+        },
+        {
+          "start": 64563153,
+          "stop_exclusive": 64890833,
+          "rows": 961,
+          "sha256": "99e16c1459d25de75bc71601516369cedc7fd7fba7aa5860437234d845e5045f"
+        },
+        {
+          "start": 65592813,
+          "stop_exclusive": 65920493,
+          "rows": 979,
+          "sha256": "64c61433705112c2357581ef58a8799b580c7a78f2607be6228de9426fd8577c"
+        },
+        {
+          "start": 68460220,
+          "stop_exclusive": 68787900,
+          "rows": 955,
+          "sha256": "683e365d773f71635911196120d40b11348709319b79e72654134f1ef0df0ce8"
+        },
+        {
+          "start": 70593990,
+          "stop_exclusive": 70921670,
+          "rows": 993,
+          "sha256": "a3c8dab550563d574082a8cceb0c760023e715d2caf4aec753fedb5dd0724b71"
+        },
+        {
+          "start": 73802831,
+          "stop_exclusive": 74130511,
+          "rows": 979,
+          "sha256": "8ecb57a9c64bca0671c440a32652434f0ad88e102ac1a20e3ecdf794d78bbbf8"
+        },
+        {
+          "start": 75217282,
+          "stop_exclusive": 75544962,
+          "rows": 998,
+          "sha256": "019472bf5f02739044c974bafdf5b9e09357272d2dde431640a706883c2c7c1c"
+        },
+        {
+          "start": 77554909,
+          "stop_exclusive": 77882589,
+          "rows": 1032,
+          "sha256": "ec148e8c58a50e3ae99b2cc28ed9c3d385cd64c360b450a903a4fe4bae705ecc"
+        },
+        {
+          "start": 79587986,
+          "stop_exclusive": 79915666,
+          "rows": 987,
+          "sha256": "e0a3ea189e625fabdae856078b13d384a6ed80f4b142cebcd5ffd8cec71210ac"
+        },
+        {
+          "start": 82609967,
+          "stop_exclusive": 82937647,
+          "rows": 978,
+          "sha256": "0b6fd736f53ec4dc435914c3f991308ddd176db9211812b55215ebccb9bf3be1"
+        },
+        {
+          "start": 84862106,
+          "stop_exclusive": 85189786,
+          "rows": 953,
+          "sha256": "06d8fd2aaa4c2d17d06466ff87781a2bb7d9552aed06be8c7b164572f7a48534"
+        },
+        {
+          "start": 86599517,
+          "stop_exclusive": 86927197,
+          "rows": 1004,
+          "sha256": "64be54a26a9401f5b09e2d0b9820df96ddb35579e4ead5e9a16b5aa824d71761"
+        },
+        {
+          "start": 88014036,
+          "stop_exclusive": 88341716,
+          "rows": 1265,
+          "sha256": "71a5a75cc1de016c5e66a5087dbdfa87e84ed21b5ca2e2cc9d0c33c280621031"
+        },
+        {
+          "start": 89918852,
+          "stop_exclusive": 90246532,
+          "rows": 964,
+          "sha256": "1485f95df008fb0741e4736f945b83ac5d96fd0ab5f1ab5e7dde97d8fdba609c"
+        },
+        {
+          "start": 93572143,
+          "stop_exclusive": 93899823,
+          "rows": 1263,
+          "sha256": "b496eccecf816819db0d01d426d1cd6324d1c1ff0b240564be80afd84d80488f"
+        },
+        {
+          "start": 95975034,
+          "stop_exclusive": 96302714,
+          "rows": 963,
+          "sha256": "37fd0de7d1e5964751bb9ee8b5dd6c5440f69de76dbeae3cd0db7ae3bed76c9c"
+        },
+        {
+          "start": 98256438,
+          "stop_exclusive": 98584118,
+          "rows": 978,
+          "sha256": "23f1eb62710474da81b61e474965b53947f76edbcafdb48393a5edd42c68297b"
+        },
+        {
+          "start": 99374575,
+          "stop_exclusive": 99702255,
+          "rows": 959,
+          "sha256": "2fd7350d2009665ce61e4d9fc6cce484f1a408d2afd59c743bef73718882f554"
+        },
+        {
+          "start": 102722450,
+          "stop_exclusive": 103050130,
+          "rows": 957,
+          "sha256": "d1adf899334462b50dcd474165f9422127953235e2dcd821f6c254fe50b916d3"
+        },
+        {
+          "start": 103744277,
+          "stop_exclusive": 104071957,
+          "rows": 951,
+          "sha256": "777513052c1f15dba01517c256cd660ea696a5e677d6ba9bd448c8ebd96ecb31"
+        },
+        {
+          "start": 105847807,
+          "stop_exclusive": 106175487,
+          "rows": 909,
+          "sha256": "778e66ac543ff3c01bb287f785e67da82a69db4663d85f8d5f7bc94c3ba60f81"
+        }
+      ],
+      "rows": 48182
+    },
+    {
+      "source": "https://cse-cic-ids2018.s3.ca-central-1.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+      "etag": "\"eb1dc2ec76efe09c8995f28bfa4c8656-23\"",
+      "original_bytes": 375945899,
+      "filename": "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+      "sha256": "d944b1aed24e32e27a746bd7fcdcbd866e8cd8dd687970bb1fd7f82bb6f9e631",
+      "windows": [
+        {
+          "start": 6469728,
+          "stop_exclusive": 6797408,
+          "rows": 785,
+          "sha256": "75870e76dad1e430779a562f3bf7c554adb2209cf6546e2523e299ea29c20581"
+        },
+        {
+          "start": 13617498,
+          "stop_exclusive": 13945178,
+          "rows": 934,
+          "sha256": "5381d3103ed08e50276195c7acc9f8267a693fc6167053575ea9d73d7b90a5b5"
+        },
+        {
+          "start": 18137882,
+          "stop_exclusive": 18465562,
+          "rows": 838,
+          "sha256": "4e3ab4c22192e5bd8111928cc18a5559824504f565e8b68cc7fbc541e72da3ba"
+        },
+        {
+          "start": 30058309,
+          "stop_exclusive": 30385989,
+          "rows": 881,
+          "sha256": "242ca0767d44fb0acb73c154160423e95fa5bddab789c9c89d4d78fa621550f1"
+        },
+        {
+          "start": 34941489,
+          "stop_exclusive": 35269169,
+          "rows": 957,
+          "sha256": "bc535e912a69633537110b9cb1afb7270580919adecbbddb96d24c76ed636d31"
+        },
+        {
+          "start": 43165485,
+          "stop_exclusive": 43493165,
+          "rows": 979,
+          "sha256": "6ca420e40e4ce2ff719d8cf0ac237253de4fe57806b9ab677b07960d3b124c8d"
+        },
+        {
+          "start": 52193638,
+          "stop_exclusive": 52521318,
+          "rows": 891,
+          "sha256": "23427b92ff90f6bdeecbf99ca3233bfe1871a0c299c4ebafc5cf3de3bb54a30b"
+        },
+        {
+          "start": 55919037,
+          "stop_exclusive": 56246717,
+          "rows": 979,
+          "sha256": "34ed37ff55add3d1f414b464ff3b66c23205bc681cbec510772693f38f5f8323"
+        },
+        {
+          "start": 68113577,
+          "stop_exclusive": 68441257,
+          "rows": 891,
+          "sha256": "0d86d808aa7848da8b53f73f2a9f48e7904df692755127eb12565f5b176cd3b6"
+        },
+        {
+          "start": 77796653,
+          "stop_exclusive": 78124333,
+          "rows": 959,
+          "sha256": "6c5693cb22a0c37066775903d5eb2c9a3227c36b9941d1208df3e6d2a44de219"
+        },
+        {
+          "start": 85582953,
+          "stop_exclusive": 85910633,
+          "rows": 918,
+          "sha256": "85658a6d06062e7bc93c5bc19f3668f782fbe056a634bc2701690f6917a543f6"
+        },
+        {
+          "start": 92550974,
+          "stop_exclusive": 92878654,
+          "rows": 970,
+          "sha256": "4c5e6ab3f89f5e4542c6ef8de116b536189d9b1bd33ab91ca32ea152768e4b8b"
+        },
+        {
+          "start": 97481536,
+          "stop_exclusive": 97809216,
+          "rows": 874,
+          "sha256": "e4b958968eefb9ff328c00cd7ef41ec80bcc6b837db0046ccb7c982db162c5de"
+        },
+        {
+          "start": 106281015,
+          "stop_exclusive": 106608695,
+          "rows": 825,
+          "sha256": "99a0fd5de51d263f5155d51251d3a5313850c1c49d5815d914cf4f0052e26dc3"
+        },
+        {
+          "start": 115999883,
+          "stop_exclusive": 116327563,
+          "rows": 866,
+          "sha256": "c3d68a70860181da37b43113a3f4931a3924767739bc2eb073ad3e2fb902351f"
+        },
+        {
+          "start": 118574846,
+          "stop_exclusive": 118902526,
+          "rows": 946,
+          "sha256": "b4a0aeb163a610bd5477748d10f9269b6d0f2ae43edcd1efcb313bcb77559481"
+        },
+        {
+          "start": 132435020,
+          "stop_exclusive": 132762700,
+          "rows": 831,
+          "sha256": "87056d64c2138dba5baa7c2a402332fe8fcdcc5e6e548b7cc6dd79b252e0ceb7"
+        },
+        {
+          "start": 139211396,
+          "stop_exclusive": 139539076,
+          "rows": 826,
+          "sha256": "b6a7febe606c1241d513faba207188dc2cefa344b2f673940db55745406641d9"
+        },
+        {
+          "start": 147154769,
+          "stop_exclusive": 147482449,
+          "rows": 855,
+          "sha256": "caf74db4433dd68137317328c0abf20012723795c6141a429d47d194645245dc"
+        },
+        {
+          "start": 154507827,
+          "stop_exclusive": 154835507,
+          "rows": 856,
+          "sha256": "b9bb77a6127c446e2079095d60281fcca66b259aa7e847eb7765239870cd2cf8"
+        },
+        {
+          "start": 159025023,
+          "stop_exclusive": 159352703,
+          "rows": 884,
+          "sha256": "e5aa7d1a7a014058c67fcbc8dfd49c04691f57b3d9fe56aecc9b06ed6eafbab7"
+        },
+        {
+          "start": 170381656,
+          "stop_exclusive": 170709336,
+          "rows": 934,
+          "sha256": "dadcb179e01e1373d80c560f0740cf9fb7c01f77ed9dc18c4aa56e151252c2bc"
+        },
+        {
+          "start": 178626664,
+          "stop_exclusive": 178954344,
+          "rows": 992,
+          "sha256": "66cb9f023df4ed72179082022fb62982c1659a36abb959d196bbcd0aa428742d"
+        },
+        {
+          "start": 187414516,
+          "stop_exclusive": 187742196,
+          "rows": 871,
+          "sha256": "32267ff61e6a60bb330cbff79a2344880b6faa97359d5c5e8af9c25b93dab22a"
+        },
+        {
+          "start": 188571522,
+          "stop_exclusive": 188899202,
+          "rows": 853,
+          "sha256": "6cc0d1b3ceb7143af4d647fe78d5d393550ace6974bb5af37497577f9c267965"
+        },
+        {
+          "start": 199765376,
+          "stop_exclusive": 200093056,
+          "rows": 1014,
+          "sha256": "57e3656bd4c161ce715752e9d895863bbae17db911c5dcb5df57d8da0d760a41"
+        },
+        {
+          "start": 206317613,
+          "stop_exclusive": 206645293,
+          "rows": 1016,
+          "sha256": "f526408df987fc0e15433e824734062f3bc1b25e42d74ebdc5e18533d6a5d239"
+        },
+        {
+          "start": 213520383,
+          "stop_exclusive": 213848063,
+          "rows": 862,
+          "sha256": "5ca7dc02e57d3bd4d8a7886615cb48642e98079cc4634effc3c47983bdd80fae"
+        },
+        {
+          "start": 219329147,
+          "stop_exclusive": 219656827,
+          "rows": 888,
+          "sha256": "a1adf4e1be6a7764d76e94d13241838765970160543e010c548cb9488f1f9049"
+        },
+        {
+          "start": 231301748,
+          "stop_exclusive": 231629428,
+          "rows": 882,
+          "sha256": "2c77765a58226849cd35f528c3bb1778c025a15187f6cac39c56ee27bcbb5826"
+        },
+        {
+          "start": 242216389,
+          "stop_exclusive": 242544069,
+          "rows": 987,
+          "sha256": "2730faea34c1fddcfa7a270ffea262d588798b5dded4276928ae3b0de80ec59c"
+        },
+        {
+          "start": 246283080,
+          "stop_exclusive": 246610760,
+          "rows": 896,
+          "sha256": "62bbf07542763aa08c1ffdf78482973d1bf556591211a5cd749dce957fcb72e9"
+        },
+        {
+          "start": 255469759,
+          "stop_exclusive": 255797439,
+          "rows": 995,
+          "sha256": "93cd5272e70c6d2c2300c3503b1ec99f0c3de7d06d8d169f8ad86b1200886ccc"
+        },
+        {
+          "start": 259673146,
+          "stop_exclusive": 260000826,
+          "rows": 902,
+          "sha256": "150d4dcfd278dfb1d763f321208213c19b47600ecaef9988907492dcb2152cc5"
+        },
+        {
+          "start": 270123301,
+          "stop_exclusive": 270450981,
+          "rows": 909,
+          "sha256": "cf1cf2987fdb8f8bf21f8818534b9c91141748a3c1c1e68caf7daaaa344dd88a"
+        },
+        {
+          "start": 281165948,
+          "stop_exclusive": 281493628,
+          "rows": 850,
+          "sha256": "7739219fdbd93df63d1a1b93e265c3f98563cd8e99e589404df536eb42110e4c"
+        },
+        {
+          "start": 287007145,
+          "stop_exclusive": 287334825,
+          "rows": 891,
+          "sha256": "b84925b40ee3e6d06d55f0fe768e589a9f00254a835b34dcd67b08356f38dc0f"
+        },
+        {
+          "start": 293348132,
+          "stop_exclusive": 293675812,
+          "rows": 947,
+          "sha256": "f981e0c0f06450e96a79e597a127ab33b160847d901bb01091995f134bd6275e"
+        },
+        {
+          "start": 302434509,
+          "stop_exclusive": 302762189,
+          "rows": 861,
+          "sha256": "f9c95c561efdc6a1a13ad8a255348a17aee656d999a2454d337a43a5e7347bd2"
+        },
+        {
+          "start": 309383687,
+          "stop_exclusive": 309711367,
+          "rows": 836,
+          "sha256": "ee861e55be5fb87a0dfbcd26eb6f030d111b46cace385804012bc0882ba98db1"
+        },
+        {
+          "start": 320151873,
+          "stop_exclusive": 320479553,
+          "rows": 890,
+          "sha256": "40bdeb631c4e5f0949ffa9bdc49797ff789810b60f3904b6f7296717efc44336"
+        },
+        {
+          "start": 328428504,
+          "stop_exclusive": 328756184,
+          "rows": 1005,
+          "sha256": "5b4a6e5a5b595db731e7285a828c6070fb4cd2b793f8c651ecdb7447593c8e19"
+        },
+        {
+          "start": 335182701,
+          "stop_exclusive": 335510381,
+          "rows": 1096,
+          "sha256": "9e99544caaf4e2b2db36631e581ffb82934f2b48abb351a267c14b40d45c117b"
+        },
+        {
+          "start": 339955489,
+          "stop_exclusive": 340283169,
+          "rows": 1097,
+          "sha256": "ecc6a74b6c74d9a0ad0105523a9e18eddb6316efce56e742239b3bf621a68288"
+        },
+        {
+          "start": 345421017,
+          "stop_exclusive": 345748697,
+          "rows": 977,
+          "sha256": "1a674ba7dccdb23accba2c0477555f2648213bc79b973763405f7ed4f09a7ceb"
+        },
+        {
+          "start": 357441838,
+          "stop_exclusive": 357769518,
+          "rows": 886,
+          "sha256": "1d00b8a17662528d1cd3c76448f99afe8676a6eac337083cad9652b2b9f29e25"
+        },
+        {
+          "start": 366218835,
+          "stop_exclusive": 366546515,
+          "rows": 990,
+          "sha256": "2a66c2a2240010c29d4a54e97b04e5b8578b933559bbfdcda65724664a682a4c"
+        },
+        {
+          "start": 368178429,
+          "stop_exclusive": 368506109,
+          "rows": 978,
+          "sha256": "54d3cd21310ecffdb3ef73c70bc2462ac6ac007059b6cb75e349ae98d3b70651"
+        }
+      ],
+      "rows": 44050
+    },
+    {
+      "source": "https://cse-cic-ids2018.s3.ca-central-1.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+      "etag": "\"2bfbfdc038eb59f60bb725d9f3ede5d7-23\"",
+      "original_bytes": 382636202,
+      "filename": "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+      "sha256": "1428b6dc072076c67848d66cc9ed9864d370da721b300d39e9980494fa32d440",
+      "windows": [
+        {
+          "start": 1552771,
+          "stop_exclusive": 1880451,
+          "rows": 862,
+          "sha256": "ee469eacde4339b2bd554df501cf1501e0b5f961cf482bac74212f6a0f3466fe"
+        },
+        {
+          "start": 8139939,
+          "stop_exclusive": 8467619,
+          "rows": 986,
+          "sha256": "6a546c63d2600d86ab1fcc5415a2561623eb849b7116de385e503fb4d699a1ef"
+        },
+        {
+          "start": 18491769,
+          "stop_exclusive": 18819449,
+          "rows": 919,
+          "sha256": "7dbae8add8e4647e0cce6bfabec7cc26d89514abadc0f3c4f9e2e591bee37216"
+        },
+        {
+          "start": 28341528,
+          "stop_exclusive": 28669208,
+          "rows": 893,
+          "sha256": "ede58a47ecb866113a90dd58dfc78d8dccef28fc9a0c01215d24287350df9ab0"
+        },
+        {
+          "start": 35198907,
+          "stop_exclusive": 35526587,
+          "rows": 769,
+          "sha256": "de176b31526c19e6e91fa1debcc001880bedbad0847ccf0ef169b38df9d331a3"
+        },
+        {
+          "start": 45992275,
+          "stop_exclusive": 46319955,
+          "rows": 966,
+          "sha256": "bc8802348cca808fc8fae509df6d8fe8affdf02f9d1786e03b52896b1a258968"
+        },
+        {
+          "start": 55073200,
+          "stop_exclusive": 55400880,
+          "rows": 855,
+          "sha256": "83f9026a362f6476b6baa676fc6050cd24f03f7f2e96d25bc68647244f7a9e8d"
+        },
+        {
+          "start": 59890661,
+          "stop_exclusive": 60218341,
+          "rows": 995,
+          "sha256": "d42e3ef1cf4b1da2d3631d7250f24d8acdc0203f77811b0b857ddeeba8a61ca8"
+        },
+        {
+          "start": 68569534,
+          "stop_exclusive": 68897214,
+          "rows": 863,
+          "sha256": "6e7ff0ba7017293d71efc294d38f34ba27b39821f821b5b852b2aa1d604e52d6"
+        },
+        {
+          "start": 75106356,
+          "stop_exclusive": 75434036,
+          "rows": 755,
+          "sha256": "f9afb249d193c1a058604dccc1f1702f804b78361d66e2a79ee265bcc2048115"
+        },
+        {
+          "start": 86907296,
+          "stop_exclusive": 87234976,
+          "rows": 955,
+          "sha256": "c750621fe54fbd80ab0165597efc6a34937004592ef3d87d9d2417e2d76ad703"
+        },
+        {
+          "start": 93744865,
+          "stop_exclusive": 94072545,
+          "rows": 880,
+          "sha256": "ac90ce2df4b59649c91f8e6750e11e73548575e68dd1f929cce28f0d150f52dd"
+        },
+        {
+          "start": 101194730,
+          "stop_exclusive": 101522410,
+          "rows": 919,
+          "sha256": "730e1c6e7f2bfe6dddf5e3c7328e77854f3c4febd49dbec9ce084de20e8e74b5"
+        },
+        {
+          "start": 106308528,
+          "stop_exclusive": 106636208,
+          "rows": 872,
+          "sha256": "844ae25ce976efd79ed7d5d1eeee3e45a6f73cd64deea7564e94a75864708325"
+        },
+        {
+          "start": 115284870,
+          "stop_exclusive": 115612550,
+          "rows": 763,
+          "sha256": "1e6e92a58bbd8f4ae015821ffa700f19bf237c13b9581915392a8e1ebb06c97f"
+        },
+        {
+          "start": 126375745,
+          "stop_exclusive": 126703425,
+          "rows": 880,
+          "sha256": "72f939b648ee06a6a7b4fbb52925634f4f929651137baf66ec6aed333ecd9cfc"
+        },
+        {
+          "start": 131420512,
+          "stop_exclusive": 131748192,
+          "rows": 854,
+          "sha256": "f2c25cdbefd4e1d2d79031867bbccdbd13ff42af20df7b2a5fb331e7bf567c1f"
+        },
+        {
+          "start": 136401491,
+          "stop_exclusive": 136729171,
+          "rows": 960,
+          "sha256": "e53b01f67b4c8d51f0fb83f93570273accf38490698785986e9473972e6cf24d"
+        },
+        {
+          "start": 150118144,
+          "stop_exclusive": 150445824,
+          "rows": 764,
+          "sha256": "2e0b730bebcaa2719b6cba3fbfa486090d015123b5b2f2278753661f84e68299"
+        },
+        {
+          "start": 152819406,
+          "stop_exclusive": 153147086,
+          "rows": 993,
+          "sha256": "fe0e98c65b30c0fbbdc4182a7bcbb986d2cd0e6486cf69a9b306b8d6dd20e216"
+        },
+        {
+          "start": 164751819,
+          "stop_exclusive": 165079499,
+          "rows": 1029,
+          "sha256": "2635ac5adb49250af3c572bcdf461d2704618d169db69a68340156f4e2214ae8"
+        },
+        {
+          "start": 170216196,
+          "stop_exclusive": 170543876,
+          "rows": 929,
+          "sha256": "54965b9e0e9062bf1211c271a5c36008aee026cfd4f64ce12298990808c8aa0b"
+        },
+        {
+          "start": 178620543,
+          "stop_exclusive": 178948223,
+          "rows": 980,
+          "sha256": "34c0bedf6c933214af8d4b894c4ef58c2d43bbaedf58c8f5f7cc694ed3bf1e0c"
+        },
+        {
+          "start": 186608606,
+          "stop_exclusive": 186936286,
+          "rows": 995,
+          "sha256": "c4aca5b4b9fae414dbd03bf460e2c9f3c7f4a94299e2fa0c69d2f0d285416f63"
+        },
+        {
+          "start": 193857270,
+          "stop_exclusive": 194184950,
+          "rows": 968,
+          "sha256": "1dfbc0f0c643a07da3455db91260afc893ae6066321eb8ed9515165a440745f5"
+        },
+        {
+          "start": 199651575,
+          "stop_exclusive": 199979255,
+          "rows": 974,
+          "sha256": "5f6d810c9bb3f4a05eea0fcc2f258b3eb8687b550dc0aa41818055ffdc794296"
+        },
+        {
+          "start": 207944127,
+          "stop_exclusive": 208271807,
+          "rows": 1016,
+          "sha256": "31d045a5628c46685d3975f02dc493a49fdcdb5f9c22a62c809dc4e373590b9e"
+        },
+        {
+          "start": 219990777,
+          "stop_exclusive": 220318457,
+          "rows": 835,
+          "sha256": "a2c9cb1fb3876db0bd3ee37518d9825a8096ac400b8b664d53eb7bb4c00776f0"
+        },
+        {
+          "start": 230209753,
+          "stop_exclusive": 230537433,
+          "rows": 990,
+          "sha256": "33883ddcdf9b8f3ccbc8cae1a668a9e155e37bd7dc03e9fe9e929008d7d6b184"
+        },
+        {
+          "start": 233953719,
+          "stop_exclusive": 234281399,
+          "rows": 929,
+          "sha256": "3fc48be89263709914be21e529cfb3fc46d3ec2fb8b29807ff134a114820778f"
+        },
+        {
+          "start": 240431586,
+          "stop_exclusive": 240759266,
+          "rows": 983,
+          "sha256": "e9b62521dbca2aab953c1241302983e06026c1b1190549a34f6d55a464092d3a"
+        },
+        {
+          "start": 248291667,
+          "stop_exclusive": 248619347,
+          "rows": 1035,
+          "sha256": "f581d02b47a052343596121ddb508d02e5e9177d7c9c8a7862c16654efc19834"
+        },
+        {
+          "start": 261948767,
+          "stop_exclusive": 262276447,
+          "rows": 755,
+          "sha256": "4b3be00d4e3906367cacc3bcc128c6ecfeac06daa0dc7f5ac2cb25e3c83ca961"
+        },
+        {
+          "start": 265000271,
+          "stop_exclusive": 265327951,
+          "rows": 873,
+          "sha256": "15a41e0c82e5f4617ad6d1a622b6367a3b478a558971344c927d4c3eae0bf7e8"
+        },
+        {
+          "start": 274321048,
+          "stop_exclusive": 274648728,
+          "rows": 757,
+          "sha256": "bce8ab566d05cfa891b6b40ba04fd0c951ae1f05426a3f1b63ca875b00fd7a18"
+        },
+        {
+          "start": 285110063,
+          "stop_exclusive": 285437743,
+          "rows": 805,
+          "sha256": "bc297010199e7629884bc1c06d61f78ea19393dcc56ea69e8a70db88bd0a1280"
+        },
+        {
+          "start": 294206985,
+          "stop_exclusive": 294534665,
+          "rows": 959,
+          "sha256": "8291b15c023f37b102c1fe508125ff8b328b325993fa47ab6c8f9082a15b34de"
+        },
+        {
+          "start": 294972930,
+          "stop_exclusive": 295300610,
+          "rows": 971,
+          "sha256": "43129d767a0fee3203fa3194521ed3856cc9e097a23b6cb1c7313196bc74b282"
+        },
+        {
+          "start": 304620703,
+          "stop_exclusive": 304948383,
+          "rows": 844,
+          "sha256": "33347682127edefecf87d3cbc2f8a179f800d33bd6f562e53a70ff863d5e3d5b"
+        },
+        {
+          "start": 311081449,
+          "stop_exclusive": 311409129,
+          "rows": 926,
+          "sha256": "262df204a9d2c750273d88523123cfb6bff5647c6385a0dd6828e8b41ca169e8"
+        },
+        {
+          "start": 326354508,
+          "stop_exclusive": 326682188,
+          "rows": 932,
+          "sha256": "25e5b7a6647feed1761e1fe08b0731a4d0c50cd220a265a61dbced2ee7d7ddd4"
+        },
+        {
+          "start": 332538305,
+          "stop_exclusive": 332865985,
+          "rows": 874,
+          "sha256": "259b3654eea7f7967f4ab528fa486b70d3a7ed55069930194446c2ab8b19e3b6"
+        },
+        {
+          "start": 338468482,
+          "stop_exclusive": 338796162,
+          "rows": 976,
+          "sha256": "f291d7cd22f68d5de541308cd5fccdc2c4f61d49bd2c983fb08ac8d03014aa4a"
+        },
+        {
+          "start": 344208760,
+          "stop_exclusive": 344536440,
+          "rows": 991,
+          "sha256": "1139e86bf4ea6c3937d81454218a01284c6b6884b9850e1c681f53496ec90549"
+        },
+        {
+          "start": 355409384,
+          "stop_exclusive": 355737064,
+          "rows": 896,
+          "sha256": "39835c645da321d98ea7ce5c70eec555ac2fa4b6edc6684642d0a4e1eb3ab767"
+        },
+        {
+          "start": 365055758,
+          "stop_exclusive": 365383438,
+          "rows": 886,
+          "sha256": "f5d5c3bb6a4bcbc9f8bbf4da4a15aab48825a864d35699dc451ab9085cafa110"
+        },
+        {
+          "start": 373008916,
+          "stop_exclusive": 373336596,
+          "rows": 945,
+          "sha256": "62aaeacebb28a195125e99fefc9793b3ac1d691cf0e4e6244fadcc531db59451"
+        },
+        {
+          "start": 376421516,
+          "stop_exclusive": 376749196,
+          "rows": 928,
+          "sha256": "06f5426a37491a64f62312f7b4f0e504a20bdcc8b22970b8d4eebbee039d641f"
+        }
+      ],
+      "rows": 43684
+    },
+    {
+      "source": "https://cse-cic-ids2018.s3.ca-central-1.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+      "etag": "\"46c0f45f8e6fe1edf1f08487448c102f-22\"",
+      "original_bytes": 358223333,
+      "filename": "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+      "sha256": "192890e0b772d307aa33854105d7b7c0f31f90a50acba50bf367ee89c716bc62",
+      "windows": [
+        {
+          "start": 5117308,
+          "stop_exclusive": 5444988,
+          "rows": 1485,
+          "sha256": "b61afc8a516aec6420cd850b33a0ee01704316844c512c3b97251a1f3c51a772"
+        },
+        {
+          "start": 9023242,
+          "stop_exclusive": 9350922,
+          "rows": 1487,
+          "sha256": "f5429319116d1d14db1a98d9e9029131efe33264b481559ad6a8def6ade06403"
+        },
+        {
+          "start": 20172999,
+          "stop_exclusive": 20500679,
+          "rows": 1482,
+          "sha256": "3c93c76e240bf5843e60797d214c577aaa18a0a20ddbc8ab62360edcc5911944"
+        },
+        {
+          "start": 26652095,
+          "stop_exclusive": 26979775,
+          "rows": 1485,
+          "sha256": "3b5b16d798faff7f8eea1403b3f85b188f147d90bbafb8b08f48eb0ae3949c53"
+        },
+        {
+          "start": 33411808,
+          "stop_exclusive": 33739488,
+          "rows": 1485,
+          "sha256": "6649f49f2086a63893b335f5cb298cf6a298e0ddeff2efb1c5c806b1b2d2e784"
+        },
+        {
+          "start": 43126191,
+          "stop_exclusive": 43453871,
+          "rows": 636,
+          "sha256": "865759c6dab5e4b0178ab75742ea656f9a247c856afcaea40da5d1eeb22a0b88"
+        },
+        {
+          "start": 51247787,
+          "stop_exclusive": 51575467,
+          "rows": 866,
+          "sha256": "79dc437492f0a1461d9f212df1e4ee8513bb2def8606a7c629cad3655afdb648"
+        },
+        {
+          "start": 56248010,
+          "stop_exclusive": 56575690,
+          "rows": 865,
+          "sha256": "14b05ecc4c2c0d0ad0db2ce94391fa4eb86ab430d69795640a36d3a916a04d5d"
+        },
+        {
+          "start": 62517905,
+          "stop_exclusive": 62845585,
+          "rows": 864,
+          "sha256": "7b23e806942aac546d3dace92cdbbf4ea6d445bf63d592c7dbcdac6b38c8c009"
+        },
+        {
+          "start": 70130095,
+          "stop_exclusive": 70457775,
+          "rows": 867,
+          "sha256": "d8ce5e25296ae6e594937ad0cadc0b54b2bb26517a3e8001fabf8861f0c49f6a"
+        },
+        {
+          "start": 76705711,
+          "stop_exclusive": 77033391,
+          "rows": 868,
+          "sha256": "9f07edb60e45782a1f9e46da7416f5907f96989e4a32f780353c953ec024f144"
+        },
+        {
+          "start": 87924541,
+          "stop_exclusive": 88252221,
+          "rows": 867,
+          "sha256": "39440b514d7e1c41500a25bb1f04248dc3a809a07f7c5b0eb40719096bb549c0"
+        },
+        {
+          "start": 95183164,
+          "stop_exclusive": 95510844,
+          "rows": 866,
+          "sha256": "1b1b895119c1e4bff8ba12b9d86a7ce5da7493ae1cd7dd2c29f7cc0caa5e04e1"
+        },
+        {
+          "start": 98445941,
+          "stop_exclusive": 98773621,
+          "rows": 864,
+          "sha256": "b2b6c9bfdef65efe38dc0a124263e0d27e4cf703782f3f279c3993a183eddde7"
+        },
+        {
+          "start": 105728491,
+          "stop_exclusive": 106056171,
+          "rows": 866,
+          "sha256": "9fdc64764cfdab62f304bdb548362243f8bea9a1aa2e7f6cfc02262039b5e04a"
+        },
+        {
+          "start": 116230514,
+          "stop_exclusive": 116558194,
+          "rows": 926,
+          "sha256": "1ffd3500fefe9a39290724541c87c67b56ec518e43a242e0f514cb40f97e06a8"
+        },
+        {
+          "start": 124994557,
+          "stop_exclusive": 125322237,
+          "rows": 837,
+          "sha256": "d9ecedf2a648f8d2b826821024340dd206c4f06147f525c687edf47f8bb88f2d"
+        },
+        {
+          "start": 133538827,
+          "stop_exclusive": 133866507,
+          "rows": 987,
+          "sha256": "8fbfbebfcb227a19cc2dd4e146f4ecb17962a8421e7811e501e941f9847d67f2"
+        },
+        {
+          "start": 135953976,
+          "stop_exclusive": 136281656,
+          "rows": 1018,
+          "sha256": "ff5a8294e9929c06a046031af727041c3f6f11294fbd7d9a9cbcb2f62745129e"
+        },
+        {
+          "start": 141855136,
+          "stop_exclusive": 142182816,
+          "rows": 770,
+          "sha256": "ea0e03dc338ec03d1a5dc84e1f57133c0133a3fce478ba79349504999f0ee7fa"
+        },
+        {
+          "start": 150564018,
+          "stop_exclusive": 150891698,
+          "rows": 831,
+          "sha256": "e3b2839326c3f1e440a6484f9ec49b10a47bd56550f0b1fd1c935e4c897aec57"
+        },
+        {
+          "start": 157861589,
+          "stop_exclusive": 158189269,
+          "rows": 947,
+          "sha256": "738621f8bb5fe58cb9717167ad3445ed8292fe0abd6d95a180c94b22929e8a24"
+        },
+        {
+          "start": 165832686,
+          "stop_exclusive": 166160366,
+          "rows": 979,
+          "sha256": "ea68e2c0ebbd3932dad2ea1cec5939aff357e1224d09a48d42e6cf15d74d6588"
+        },
+        {
+          "start": 174269836,
+          "stop_exclusive": 174597516,
+          "rows": 957,
+          "sha256": "b4015f741bd0d736166834801d36f1d41867e6e00b8fb58307483b55476bb2c7"
+        },
+        {
+          "start": 179175575,
+          "stop_exclusive": 179503255,
+          "rows": 879,
+          "sha256": "f2a086b8884d8840c577053a589f7fa5da0c3085d4f5f6c368a5cf705b8be518"
+        },
+        {
+          "start": 193484336,
+          "stop_exclusive": 193812016,
+          "rows": 988,
+          "sha256": "447699af27eb4962f3d5876b2c38db21e454d04907827f86db1f1b503d30c6d7"
+        },
+        {
+          "start": 197111277,
+          "stop_exclusive": 197438957,
+          "rows": 1000,
+          "sha256": "b7aa244bea51df4889c8e0028bf5aeeea99f1392bb29523000ab7200b083eb42"
+        },
+        {
+          "start": 202812167,
+          "stop_exclusive": 203139847,
+          "rows": 811,
+          "sha256": "2afbfa56c09205d523042746734cc62a02008c644f7994555ee4e6a7e65cdc9a"
+        },
+        {
+          "start": 212782383,
+          "stop_exclusive": 213110063,
+          "rows": 928,
+          "sha256": "9ade45208500b2f175e74aaaf57695161d3fb5acc7c878d7dafb4e19006c0ee3"
+        },
+        {
+          "start": 220120847,
+          "stop_exclusive": 220448527,
+          "rows": 850,
+          "sha256": "892a5083ae303f0afe5d4acc88feb408d3e037c3ede041599169a1233a514c81"
+        },
+        {
+          "start": 225820333,
+          "stop_exclusive": 226148013,
+          "rows": 838,
+          "sha256": "364474016228303fef701b98dfd4153b975c234e1145f58db73534ffcfe533cf"
+        },
+        {
+          "start": 236220310,
+          "stop_exclusive": 236547990,
+          "rows": 707,
+          "sha256": "2a17fb8349625d4cfbb4d29ee4ff0510952d46a15b9905f33674681e8e3fec75"
+        },
+        {
+          "start": 241434516,
+          "stop_exclusive": 241762196,
+          "rows": 697,
+          "sha256": "61789c983f1a64bb99eff7f5455b3ba474c285cbc431433321cd6397c63cc195"
+        },
+        {
+          "start": 249323223,
+          "stop_exclusive": 249650903,
+          "rows": 994,
+          "sha256": "7613b06dc27d19c7b42ee9e2d3b8564db0c2b6011cd697bef5520a30e71597c4"
+        },
+        {
+          "start": 256215924,
+          "stop_exclusive": 256543604,
+          "rows": 837,
+          "sha256": "ef344b9510f9ffcf27c6091785cff74da137ea65dc56a43ad2831e876c24ed65"
+        },
+        {
+          "start": 264636782,
+          "stop_exclusive": 264964462,
+          "rows": 909,
+          "sha256": "5c62e4d0b915af56c4f3234cd2a076839453b68cfc2c4a553fa66f8f71f8c07f"
+        },
+        {
+          "start": 272168413,
+          "stop_exclusive": 272496093,
+          "rows": 829,
+          "sha256": "378d905e46b01b55ab746e2a4677b5c5e5160937f8cc42365121daf72418f112"
+        },
+        {
+          "start": 280074105,
+          "stop_exclusive": 280401785,
+          "rows": 935,
+          "sha256": "fb8ad33a571ab683b655e5708c7485ac36820d690fc26d8dfd4bd530cc8b66d7"
+        },
+        {
+          "start": 285939843,
+          "stop_exclusive": 286267523,
+          "rows": 999,
+          "sha256": "cbdc93c42c4a96588905eeba2019096a6f3bac830b87428ff52cfbb33b613698"
+        },
+        {
+          "start": 294812366,
+          "stop_exclusive": 295140046,
+          "rows": 826,
+          "sha256": "0f659319439864a3ed570f73f478cc596f7849082a863029e262e28759a5ae27"
+        },
+        {
+          "start": 299068429,
+          "stop_exclusive": 299396109,
+          "rows": 952,
+          "sha256": "e7e2d5e50381602bfc8ebd7fac6a5923806c9f90e49b621f64a258ddcacbd0bc"
+        },
+        {
+          "start": 309467034,
+          "stop_exclusive": 309794714,
+          "rows": 932,
+          "sha256": "864d42d98f65516474e4c3ff2ee14050bcd1e5863c1e432cfa9b50379b0bc364"
+        },
+        {
+          "start": 319677498,
+          "stop_exclusive": 320005178,
+          "rows": 881,
+          "sha256": "2d440f2670fef883f9f660b8c0e9df94dd22c72230694c4eb8211d6581ac8856"
+        },
+        {
+          "start": 326400016,
+          "stop_exclusive": 326727696,
+          "rows": 931,
+          "sha256": "9e6f7366f1ff39ed3e485e6c076ddf4b4962c8be6642c84cb0f7c41c7c552031"
+        },
+        {
+          "start": 332570937,
+          "stop_exclusive": 332898617,
+          "rows": 1003,
+          "sha256": "ed8919341a53f877152c729cf9bd10aad16369cbacef17b3ca20ab53a002380e"
+        },
+        {
+          "start": 342822861,
+          "stop_exclusive": 343150541,
+          "rows": 985,
+          "sha256": "719e9e1b6d18ffcb00f87e291b9cc55ddb4ebad39eed9f81d6453330c603ee7e"
+        },
+        {
+          "start": 344579142,
+          "stop_exclusive": 344906822,
+          "rows": 866,
+          "sha256": "68696a51481c6f41eab0b2a1af3f861186502b7e6cc8a8cbb2536829bd8399ef"
+        },
+        {
+          "start": 357374143,
+          "stop_exclusive": 357701823,
+          "rows": 865,
+          "sha256": "8fdb697ce85e73cc1edebe9e3b49dda8c0641c3bf432878cdddae429affbe8af"
+        }
+      ],
+      "rows": 45547
+    },
+    {
+      "source": "https://cse-cic-ids2018.s3.ca-central-1.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+      "etag": "\"3a1d6b804ba9f6a3085973c2fa425883-20\"",
+      "original_bytes": 328893673,
+      "filename": "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+      "sha256": "bb286dff73f05b5c197582d2840c5897ea841573d03065f569eac29388860109",
+      "windows": [
+        {
+          "start": 312827,
+          "stop_exclusive": 640507,
+          "rows": 916,
+          "sha256": "791514d4d20a68785626695c97b457d99af76038409336d63801d1799be90953"
+        },
+        {
+          "start": 10119961,
+          "stop_exclusive": 10447641,
+          "rows": 1001,
+          "sha256": "8720cbc5f7db749f9e02a8aa4ae93d24205a68d43a4e04eb7448a49607e947eb"
+        },
+        {
+          "start": 17195058,
+          "stop_exclusive": 17522738,
+          "rows": 1003,
+          "sha256": "dc9caa9971a3c79ea0f843bc9bdb3e641dc95439a794ea1959d2e09e63e5b28f"
+        },
+        {
+          "start": 21757010,
+          "stop_exclusive": 22084690,
+          "rows": 999,
+          "sha256": "6fa3319bda1b3b285018d60a2e9da5db710ad79e3dd3bbf4eaa54b7111b87e98"
+        },
+        {
+          "start": 33299758,
+          "stop_exclusive": 33627438,
+          "rows": 1013,
+          "sha256": "94df1ae0a9f4e4fb540959244cb8239fa990dbe415d3be3ab9b2aec34125a55e"
+        },
+        {
+          "start": 35179973,
+          "stop_exclusive": 35507653,
+          "rows": 1002,
+          "sha256": "cc6bc924c8072505b05611d47577cd8d5cd1f472aa41e17363f27b5c60337996"
+        },
+        {
+          "start": 42425645,
+          "stop_exclusive": 42753325,
+          "rows": 1004,
+          "sha256": "aa91dd49c31661eeeb85c50c4d5d36ca3bfa5fcba2726983143185f6e3fa2552"
+        },
+        {
+          "start": 50336949,
+          "stop_exclusive": 50664629,
+          "rows": 1002,
+          "sha256": "7d73dd0ed316b61fe051c90ceb0303b71032172dbe6d80ccd15ed9b582fd984a"
+        },
+        {
+          "start": 55471333,
+          "stop_exclusive": 55799013,
+          "rows": 1011,
+          "sha256": "833e5ee7de2521b9c7805d02c85d5a33a23757adc4f1126f4d0afa4f3cc72b66"
+        },
+        {
+          "start": 65777843,
+          "stop_exclusive": 66105523,
+          "rows": 1019,
+          "sha256": "23a82645d18e772a32012ef7fe8e2c4369cad52d29e8b6af4f6580e245a4accb"
+        },
+        {
+          "start": 71431637,
+          "stop_exclusive": 71759317,
+          "rows": 1003,
+          "sha256": "8b9f9cbff9f943ce73ecb5e52dbedb4f495e38b9c2ae844577633a07abae4ef2"
+        },
+        {
+          "start": 78248514,
+          "stop_exclusive": 78576194,
+          "rows": 1012,
+          "sha256": "d1b5d287afc9ac5157a2079f9d41ee09f037fff42cab576b5c975e604624ff05"
+        },
+        {
+          "start": 86554072,
+          "stop_exclusive": 86881752,
+          "rows": 1018,
+          "sha256": "3ccdbf569637351c2f9b1ed8c16ff4bffeafde249d16075c668dc0f59ec0970e"
+        },
+        {
+          "start": 89463107,
+          "stop_exclusive": 89790787,
+          "rows": 1015,
+          "sha256": "e15df76386ef611358fd50818b4dcfb8fb9822edb3d7a3af56948127c9db654c"
+        },
+        {
+          "start": 97057106,
+          "stop_exclusive": 97384786,
+          "rows": 1012,
+          "sha256": "12d4bccf7c0669fd86494f515a256ffce54d37a83136001a33700a3359b810d6"
+        },
+        {
+          "start": 103722058,
+          "stop_exclusive": 104049738,
+          "rows": 1015,
+          "sha256": "ab4bcbd4550b08468f7c6d6b49e9c23827b8de9059ca62b31a3350c41d49f246"
+        },
+        {
+          "start": 110400990,
+          "stop_exclusive": 110728670,
+          "rows": 1061,
+          "sha256": "fec784d97e0e18802c026500f21853db9fc49b9a896e5a544c9e52a58ade0640"
+        },
+        {
+          "start": 117171701,
+          "stop_exclusive": 117499381,
+          "rows": 1062,
+          "sha256": "1754c86b8d5820ca107e5fc2cbaa4328fa16d6583894002a4a58a36cf815e1f9"
+        },
+        {
+          "start": 127346387,
+          "stop_exclusive": 127674067,
+          "rows": 1064,
+          "sha256": "d2a0c5e90cc0ea92b070bda7a6b1080e0ac196e24ffb1ef72b65a9a888920979"
+        },
+        {
+          "start": 131092484,
+          "stop_exclusive": 131420164,
+          "rows": 1065,
+          "sha256": "46ec4010466743717490037619a8d347908138f880edfea8a86ca69847adfba0"
+        },
+        {
+          "start": 143189871,
+          "stop_exclusive": 143517551,
+          "rows": 1067,
+          "sha256": "615d2d81fe1a12d72ad6f08f8c422eaaa5503bcb6ec23200ab0090e5cfe186d2"
+        },
+        {
+          "start": 144328325,
+          "stop_exclusive": 144656005,
+          "rows": 1067,
+          "sha256": "c82e8116e14c4dd784564c05b955db5684304076fd1f7a159fe9eee3e77814f4"
+        },
+        {
+          "start": 156966764,
+          "stop_exclusive": 157294444,
+          "rows": 1069,
+          "sha256": "0440f1dc81d7364e95b1bbe0964dd64a572a766a46c7188a63e1c76b0a7b0fce"
+        },
+        {
+          "start": 159805823,
+          "stop_exclusive": 160133503,
+          "rows": 1065,
+          "sha256": "74a99b9d16ef77419e77ab60b25c0fa4d67f4fb6e8513aa2fff71cf8833486a4"
+        },
+        {
+          "start": 169296844,
+          "stop_exclusive": 169624524,
+          "rows": 1069,
+          "sha256": "62e2c36d81a3896d747058ec02e409adbd858fa06dce76b42933a5e1b00c2350"
+        },
+        {
+          "start": 173052472,
+          "stop_exclusive": 173380152,
+          "rows": 1065,
+          "sha256": "31b9478223deae0b6c1b7ecf6a1136837caabde5613a3232cced7c0a70f84e59"
+        },
+        {
+          "start": 183592522,
+          "stop_exclusive": 183920202,
+          "rows": 1065,
+          "sha256": "e6568812e2301eb699aa84758c078c5a8ef37d94dc7a7a5ebb60df0d5bd7ae9a"
+        },
+        {
+          "start": 186896591,
+          "stop_exclusive": 187224271,
+          "rows": 1065,
+          "sha256": "b3d361fe38afc88fa28fa90143e07d1911299e3046ac5d9d0c4f6ebce92eac14"
+        },
+        {
+          "start": 192857039,
+          "stop_exclusive": 193184719,
+          "rows": 1064,
+          "sha256": "5c20fd4844e911f309f84fcec06c9f35bc2008509d5a1b7f219e989005742488"
+        },
+        {
+          "start": 200830058,
+          "stop_exclusive": 201157738,
+          "rows": 1067,
+          "sha256": "1ca49478192e33d66820ac27f2948be5516a984f1bfdd195f709fcbf72a61730"
+        },
+        {
+          "start": 208125331,
+          "stop_exclusive": 208453011,
+          "rows": 1066,
+          "sha256": "a380db825467d94c3e4123d96d7537739b18d3dfcd9f7e8c569af4c31ac6c803"
+        },
+        {
+          "start": 215768795,
+          "stop_exclusive": 216096475,
+          "rows": 1066,
+          "sha256": "1f743ced77dae1c81723bafe36f246a8af6de4f6c9c9942772c0918108dad435"
+        },
+        {
+          "start": 222859599,
+          "stop_exclusive": 223187279,
+          "rows": 1065,
+          "sha256": "8af433685a592961d3150c79504f023ee47ff0f76a43b93c01f1b2adfc94b653"
+        },
+        {
+          "start": 228009817,
+          "stop_exclusive": 228337497,
+          "rows": 1066,
+          "sha256": "6372cee400e6693bc008bb708fed3cf96ee8341aa1ee827342e2f2bc55d900d5"
+        },
+        {
+          "start": 239262257,
+          "stop_exclusive": 239589937,
+          "rows": 1063,
+          "sha256": "b213ba030d5ebbc14059e1e6a39dd24e0255a0678b765189b8c721348bf51012"
+        },
+        {
+          "start": 241441340,
+          "stop_exclusive": 241769020,
+          "rows": 1063,
+          "sha256": "9a06abf92c6fc2c9f5dedc87b2fefc044d515b14977c26ae80f46a8831104964"
+        },
+        {
+          "start": 249529194,
+          "stop_exclusive": 249856874,
+          "rows": 1062,
+          "sha256": "d1aa4c1c07665f105d42bc674c2d7cf8f74c1ccd6728555d1148f1d4420e11d3"
+        },
+        {
+          "start": 259495854,
+          "stop_exclusive": 259823534,
+          "rows": 1058,
+          "sha256": "3aa1776729d28845ea33118afdefdd397a6127bac81ab73630ef0881cc3a1831"
+        },
+        {
+          "start": 262717545,
+          "stop_exclusive": 263045225,
+          "rows": 1059,
+          "sha256": "65253ac80954cd403636fa6e12c2f849b3e78892056aba149fc00d92c584d05d"
+        },
+        {
+          "start": 268044103,
+          "stop_exclusive": 268371783,
+          "rows": 1057,
+          "sha256": "fd1e738f1f3294df5cde3fd634b61c4e79f508b186e8464c777607427b287c89"
+        },
+        {
+          "start": 274336914,
+          "stop_exclusive": 274664594,
+          "rows": 1059,
+          "sha256": "cbe6194e76bfb4c86b1d1a9ea7b5bd07a5d0e881214ae3ad91b181a7a6b4fe8c"
+        },
+        {
+          "start": 282376070,
+          "stop_exclusive": 282703750,
+          "rows": 1056,
+          "sha256": "5baf3b0fa566a4e6c158deec75517aad5fa44c882ed62e48105593693ae06d64"
+        },
+        {
+          "start": 292707180,
+          "stop_exclusive": 293034860,
+          "rows": 1058,
+          "sha256": "777ff9048c92bcf0f451a3785827c98655aaca66bcddc00b2376f107fbb046da"
+        },
+        {
+          "start": 299786200,
+          "stop_exclusive": 300113880,
+          "rows": 1060,
+          "sha256": "b5017d4b634717301a00ca7a6dfcc78333aaa7ee4163cc4304f43d9dde23d02b"
+        },
+        {
+          "start": 306635988,
+          "stop_exclusive": 306963668,
+          "rows": 1060,
+          "sha256": "d83386e06e291e1a4558f8056b65fca37427ea8fd80df94abc3417d9af2dc384"
+        },
+        {
+          "start": 314851652,
+          "stop_exclusive": 315179332,
+          "rows": 1058,
+          "sha256": "891a06b869054e35e1ac54217c26dc1bebe21df4e6cc317db9c0c5f7d931d719"
+        },
+        {
+          "start": 318473772,
+          "stop_exclusive": 318801452,
+          "rows": 1059,
+          "sha256": "70418c4b15041b6c69ed17b48c3fddd32ed9aae587e3b53d4c5eed9448085cf6"
+        },
+        {
+          "start": 326238892,
+          "stop_exclusive": 326566572,
+          "rows": 1058,
+          "sha256": "670105ef8f199e6d1abd099da33e33dd319adb9d23ac5ed50c3d8b75f7bbab13"
+        }
+      ],
+      "rows": 50053
+    },
+    {
+      "source": "https://cse-cic-ids2018.s3.ca-central-1.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv",
+      "etag": "\"af10d2362a17be6331cfc6d1ce2474f2-13\"",
+      "original_bytes": 209249758,
+      "filename": "Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv",
+      "sha256": "109eac6df5f6aa3d17dc92cefb0b20eb4d2dde049a7089f81fc319327fcaef3c",
+      "windows": [
+        {
+          "start": 1212152,
+          "stop_exclusive": 1539832,
+          "rows": 833,
+          "sha256": "00dc697fec3da5705aa11159aaa7a33b022e2b59727c52eb11ed619869485dd0"
+        },
+        {
+          "start": 4615412,
+          "stop_exclusive": 4943092,
+          "rows": 990,
+          "sha256": "d425fdf632092e71a019b31b20e4446c7cdf38c275e0821f09d436696199065d"
+        },
+        {
+          "start": 11759743,
+          "stop_exclusive": 12087423,
+          "rows": 839,
+          "sha256": "d577355b6093a2525b814ae22a1079a0ddd04435b9878247089c25128164be32"
+        },
+        {
+          "start": 16764783,
+          "stop_exclusive": 17092463,
+          "rows": 827,
+          "sha256": "09a851bb9c2e3332500cdb4804a19e1c4fdf8975f91e7486c98a5384c2120966"
+        },
+        {
+          "start": 18278260,
+          "stop_exclusive": 18605940,
+          "rows": 857,
+          "sha256": "4a778f194997dadddc186c8b39c43f8b5fcce696c31b63d818043a23ef79c4f1"
+        },
+        {
+          "start": 24424327,
+          "stop_exclusive": 24752007,
+          "rows": 822,
+          "sha256": "30c686072f75775b8d6c54374378260bad082acc8b5395e7619d0f73ec355f7a"
+        },
+        {
+          "start": 29862629,
+          "stop_exclusive": 30190309,
+          "rows": 976,
+          "sha256": "680a0e8cbb275ec1c9fdab331ebbbdd0b5227049742a8c66d3a765985fbc4dfc"
+        },
+        {
+          "start": 31024914,
+          "stop_exclusive": 31352594,
+          "rows": 807,
+          "sha256": "8cf202925001040616e323023e5e625d8060c9cb9ba1ef42d76a80a8d5b516c5"
+        },
+        {
+          "start": 38491932,
+          "stop_exclusive": 38819612,
+          "rows": 1015,
+          "sha256": "4e4fdc8ea91774953117c8f4c085c1fe3b07cd0a6f4c3a877f2cd799576b55a3"
+        },
+        {
+          "start": 42780522,
+          "stop_exclusive": 43108202,
+          "rows": 853,
+          "sha256": "68450f5e8ba65769a8bb7f75bf4c2a593a3f5f693b08ac415dc958323a7d6bbd"
+        },
+        {
+          "start": 46505359,
+          "stop_exclusive": 46833039,
+          "rows": 984,
+          "sha256": "80367cadd15a5ea1a77a5f7f1da28a48a7e9743bd4640b465953384a003e8bad"
+        },
+        {
+          "start": 48688956,
+          "stop_exclusive": 49016636,
+          "rows": 819,
+          "sha256": "fa1c6e362f8722a8a13fefb65c96927942f558c5a79273e77498f4cbff4fbdf6"
+        },
+        {
+          "start": 53152703,
+          "stop_exclusive": 53480383,
+          "rows": 967,
+          "sha256": "c27ed66d7b753252424a0c636966cc48fa70993cc5068cb73ba13edd18745ac1"
+        },
+        {
+          "start": 59149462,
+          "stop_exclusive": 59477142,
+          "rows": 829,
+          "sha256": "e9fe1d20a0205c5cb24ab6e57e7f6f490c29bbff6457ad110960e455f05bce7f"
+        },
+        {
+          "start": 61192211,
+          "stop_exclusive": 61519891,
+          "rows": 788,
+          "sha256": "6be780f9fa2553db55eb8f847ce9e785de2a8205692106c55987d79b9dedec7d"
+        },
+        {
+          "start": 67839514,
+          "stop_exclusive": 68167194,
+          "rows": 1174,
+          "sha256": "ef0c7d07b9aa4d21ff79728eaa3d9bbcf6e85b5f9346820455fce9109624f404"
+        },
+        {
+          "start": 70680542,
+          "stop_exclusive": 71008222,
+          "rows": 1161,
+          "sha256": "c627892f97e26a4e6e8775f0b812e339bfe4b3cae6e01bd209218d1f0071fe65"
+        },
+        {
+          "start": 77239100,
+          "stop_exclusive": 77566780,
+          "rows": 978,
+          "sha256": "53cbdafc87193e3942cc8c343e240f04111f837ff7aeade7509d706cef780e58"
+        },
+        {
+          "start": 80033994,
+          "stop_exclusive": 80361674,
+          "rows": 998,
+          "sha256": "886d25ba835a2c32968d8766aae70c570ec961d297069941fe9488adfbcd3d5b"
+        },
+        {
+          "start": 84652506,
+          "stop_exclusive": 84980186,
+          "rows": 1036,
+          "sha256": "7b453f7af53cde16633ae3e577cb36911e2e48e332347e737c5fb746f6c49685"
+        },
+        {
+          "start": 89527268,
+          "stop_exclusive": 89854948,
+          "rows": 894,
+          "sha256": "1b5d5c8bb626f3da544cd52434b0087fe9478612304c12c527c0fbebb03c9fb5"
+        },
+        {
+          "start": 93845691,
+          "stop_exclusive": 94173371,
+          "rows": 965,
+          "sha256": "f8d07baf6d1c56fe383cb980d4739f5b7cc25b5de8d35d49a56ca07a7ff45301"
+        },
+        {
+          "start": 98320307,
+          "stop_exclusive": 98647987,
+          "rows": 835,
+          "sha256": "3ba0a1a3bc85c45734bda62025d3b0afc76a0c01b0d761df1d288d8dee222568"
+        },
+        {
+          "start": 100712429,
+          "stop_exclusive": 101040109,
+          "rows": 844,
+          "sha256": "1aec3f0ddd103e0a343359db5ae62017840282d71de2ffa900dcd93df075129e"
+        },
+        {
+          "start": 105108527,
+          "stop_exclusive": 105436207,
+          "rows": 943,
+          "sha256": "a9bce9df43af0c8c13caf4f52ae83a122057d9e9dfddf0102a204965cf6d8f14"
+        },
+        {
+          "start": 111346629,
+          "stop_exclusive": 111674309,
+          "rows": 961,
+          "sha256": "e9323f9a888b832f0d7a289bf95e8c143deea806fe3ea37898b7c55ea15b9a00"
+        },
+        {
+          "start": 114609841,
+          "stop_exclusive": 114937521,
+          "rows": 954,
+          "sha256": "9a386c69f1953e38cdcc9835330db0c499dc5f31b05a6f37b76235d663ae4ac1"
+        },
+        {
+          "start": 118395156,
+          "stop_exclusive": 118722836,
+          "rows": 915,
+          "sha256": "7018bf2b8eb4f4d4aa3472fde008dc82f43075291bb94a87c57a882b43791fda"
+        },
+        {
+          "start": 123541184,
+          "stop_exclusive": 123868864,
+          "rows": 1469,
+          "sha256": "7c3d61ee66f844121d60fcf42a4582d6cdf1c6ee52b38a00d49cba13575a73e6"
+        },
+        {
+          "start": 128315129,
+          "stop_exclusive": 128642809,
+          "rows": 1117,
+          "sha256": "981883f00229c4349899b64e0a030b8a350a02673e066e3431054220ec326d9b"
+        },
+        {
+          "start": 131698391,
+          "stop_exclusive": 132026071,
+          "rows": 899,
+          "sha256": "128750381352ac6be2f99a7aa379fedc09c29cb7b15e57cf1f61924ef2d95542"
+        },
+        {
+          "start": 136204832,
+          "stop_exclusive": 136532512,
+          "rows": 1066,
+          "sha256": "a8b70145c01c550c93997d04230fd025403adc580573c5098f9f79b75e59fd75"
+        },
+        {
+          "start": 141122950,
+          "stop_exclusive": 141450630,
+          "rows": 908,
+          "sha256": "73897fb56c2a38625199944145031715d30d7a407a449d90b32c88a6fb005e97"
+        },
+        {
+          "start": 145497353,
+          "stop_exclusive": 145825033,
+          "rows": 897,
+          "sha256": "1c501ad164a113a2e049c975ea8d063cf47a25b1603fad492a8c7956652e13a2"
+        },
+        {
+          "start": 148285432,
+          "stop_exclusive": 148613112,
+          "rows": 978,
+          "sha256": "083ac2df07d36e8e59a2cb102bc1cde028f229220ac1d8044fb90ae80ca9ff13"
+        },
+        {
+          "start": 156308612,
+          "stop_exclusive": 156636292,
+          "rows": 1063,
+          "sha256": "ddbc8421e37d9214e2c2d4e4c7c664fc6f53e3c8fd5e49976fedae69bbf3ff5b"
+        },
+        {
+          "start": 158884552,
+          "stop_exclusive": 159212232,
+          "rows": 1030,
+          "sha256": "d58da6870a6a3bd70fa9216749e1607c68de0846cd90ee8a90bbabc324dc972c"
+        },
+        {
+          "start": 164366952,
+          "stop_exclusive": 164694632,
+          "rows": 1048,
+          "sha256": "21f43a3132172346256ea9847b54557fb49049ac5f1e1556035d56bf74930342"
+        },
+        {
+          "start": 166144655,
+          "stop_exclusive": 166472335,
+          "rows": 1079,
+          "sha256": "61763e21f66a18c38eb9006767bfa942608389a84c5b143d896a0c7878ee3ad6"
+        },
+        {
+          "start": 172091659,
+          "stop_exclusive": 172419339,
+          "rows": 1045,
+          "sha256": "f2d2e5bb1362b531b367bde1f63c288738e885ae9e96ce49400bbe86d991e4e6"
+        },
+        {
+          "start": 174799388,
+          "stop_exclusive": 175127068,
+          "rows": 1056,
+          "sha256": "73899065afa4ce29d441b74cd91eeeaeddfe37e4fcf6e2047a46dd25c4668548"
+        },
+        {
+          "start": 178848458,
+          "stop_exclusive": 179176138,
+          "rows": 973,
+          "sha256": "7b7179f8d8632ea7616dbefe0982a850a4cf4c48672b192e6eeb17cd0f55257e"
+        },
+        {
+          "start": 186012529,
+          "stop_exclusive": 186340209,
+          "rows": 910,
+          "sha256": "e1ac04305d477bd6e14037e781e81971b5ea56aa43ace8a02822e89a21527b0e"
+        },
+        {
+          "start": 189553832,
+          "stop_exclusive": 189881512,
+          "rows": 1016,
+          "sha256": "544a435a7c11c0697d6da5ddd473973078eab2053c66a669a57f5560a69145b9"
+        },
+        {
+          "start": 192310852,
+          "stop_exclusive": 192638532,
+          "rows": 890,
+          "sha256": "a007ae83a46fdc361f1223dd1bc4116e09afed144679895de99a44593f2c0fde"
+        },
+        {
+          "start": 199774065,
+          "stop_exclusive": 200101745,
+          "rows": 1035,
+          "sha256": "f57dbcb966711c631099ee89adf19f60d5eb87b719163001c3efa1378c3986b6"
+        },
+        {
+          "start": 203190004,
+          "stop_exclusive": 203517684,
+          "rows": 916,
+          "sha256": "5301f4545b7e17fdce4e817b2258399bf8c3c3d3b432f1659b74cd46bce4a277"
+        },
+        {
+          "start": 206229995,
+          "stop_exclusive": 206557675,
+          "rows": 1032,
+          "sha256": "e780fdb9076235b402628ffff556ed437bbf1636b847122fe53afb9d6274799e"
+        }
+      ],
+      "rows": 46291
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "status": "complete",
+  "started_utc": "2026-12-12T13:51:41.498744+00:00",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "source": "2017",
+  "target": "2018",
+  "k": 12,
+  "grouping": "capture date inferred from official capture filename/calendar",
+  "code_sha256": "a395568d90e93eba758bb20a26a3e9a4b46118baddc0e5055737e0812951244c",
+  "hardware": {
+    "system": "Windows-11-10.0.26200-SP0",
+    "logical_processors": 12,
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+    "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "installed_ram_bytes": 17179869184,
+    "os_visible_ram_bytes": 16802910208
+  },
+  "pools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "D:\\3MIT\\ids_research\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-9e3e5a4229c1ca39f10dc82bba9e2b2b.dll",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "vcomp",
+      "filepath": "D:\\3MIT\\ids_research\\.venv\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "D:\\3MIT\\ids_research\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+      "version": "0.3.31.dev",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "finished_utc": "2026-12-12T13:54:00.422761+00:00",
+  "fits": 15,
+  "score_files": 45,
+  "evaluations": 90
+}

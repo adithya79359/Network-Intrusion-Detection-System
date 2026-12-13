@@ -1,0 +1,13 @@
+{
+  "files": [
+    {
+      "dataset": "2018",
+      "file": "2018\\Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+      "size": 352368373,
+      "sha256": "d96f38e7496aba83475031e6fb8c6fdf1abf6aa1b71325a917798f3c7de93de1",
+      "source": "https://cse-cic-ids2018.s3.ca-central-1.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+      "etag": "\"2cef2d9c87fc74df84d7424f6949f1b3-22\""
+    }
+  ],
+  "note": "SHA-256 values record local downloaded bytes; S3 multipart ETags are not SHA-256 hashes. Subset selections are not a full benchmark."
+}

@@ -1,0 +1,225 @@
+{
+  "started_utc": "2026-12-12T10:55:15.165500+00:00",
+  "status": "complete",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "cap_per_file": 30000,
+  "sampling_seeds": [
+    101,
+    202
+  ],
+  "feature_counts": [
+    6,
+    12
+  ],
+  "fixed_threshold": 0.5,
+  "validation_fpr_limit": 0.01,
+  "thread_limit": 1,
+  "hardware": {
+    "system": "Windows-11-10.0.26200-SP0",
+    "logical_processors": 12,
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+    "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "installed_ram_bytes": 17179869184,
+    "os_visible_ram_bytes": 16802910208
+  },
+  "source_hashes": {
+    "download_data.py": "09a95874076fb27937df2d0651add32f5102c50485a8e103b727cfde944cff5f",
+    "experiment.py": "a9182a4acb7797a1b199508c371c04413b6bf6eb4c1d8eca823df69b6d0481f6",
+    "rerun.py": "c276e7bcdd5d52fd5e57ec1d5dc59f0cdbe3b4d292d4791695af49d2c25f6b6f",
+    "sample_cic2018.py": "2dd91388c84f0da64cfe1b8fb9fe75b4df5b883569a8f1ac2847ed76f17ea90d"
+  },
+  "invocation": [
+    "python",
+    "rerun.py",
+    "--raw-root",
+    "data"
+  ],
+  "estimators": {
+    "LR": {
+      "impute": {
+        "add_indicator": false,
+        "copy": true,
+        "fill_value": null,
+        "keep_empty_features": false,
+        "missing_values": "nan",
+        "strategy": "median"
+      },
+      "scale": {
+        "copy": true,
+        "with_mean": true,
+        "with_std": true
+      },
+      "model": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 500,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "RF": {
+      "impute": {
+        "add_indicator": false,
+        "copy": true,
+        "fill_value": null,
+        "keep_empty_features": false,
+        "missing_values": "nan",
+        "strategy": "median"
+      },
+      "scale": {
+        "copy": true,
+        "with_mean": true,
+        "with_std": true
+      },
+      "model": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 12,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 5,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 80,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "HGB": {
+      "impute": {
+        "add_indicator": false,
+        "copy": true,
+        "fill_value": null,
+        "keep_empty_features": false,
+        "missing_values": "nan",
+        "strategy": "median"
+      },
+      "scale": {
+        "copy": true,
+        "with_mean": true,
+        "with_std": true
+      },
+      "model": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": "auto",
+        "interaction_cst": null,
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 100,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      }
+    }
+  },
+  "timing": "100 single calls and 20 batches of 512 after warm-up, as in experiment.py",
+  "inputs": {
+    "cic2017_source.json": "98021112c9bc475508953d1173c5095f67e09703894cdf9a0220b7a9cdeca4f5",
+    "cic2018_windows.json": "61e6c68016d5a2daa02796070aa96bb59a1b3c41d03df094a478642dc677a9d7",
+    "download-manifest.json": "a270e60379e4f86daa1b4a6579f2e0345b64c666ae9f2642d54244edb9e4f2e4"
+  },
+  "estimator_seed_note": "random_state is set to the corresponding seed at fit time",
+  "sample_sha256": {
+    "2017.parquet": "989a2c49b02b9076204b87d8ade1a7545277da458c39751ccc809a6972113740",
+    "2018.parquet": "431f1f537c08387fc1ba48a79ab7f58e378abf12e1082b89eecfa0ec7fc7562d"
+  },
+  "pools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "D:\\3MIT\\ids_research\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-9e3e5a4229c1ca39f10dc82bba9e2b2b.dll",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "vcomp",
+      "filepath": "D:\\3MIT\\ids_research\\.venv\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "D:\\3MIT\\ids_research\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+      "version": "0.3.31.dev",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "finished_utc": "2026-12-12T11:06:27.115474+00:00",
+  "fits": 90,
+  "evaluations": 660,
+  "score_files": 330,
+  "pools_at_completion": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "D:\\3MIT\\ids_research\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-9e3e5a4229c1ca39f10dc82bba9e2b2b.dll",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "vcomp",
+      "filepath": "D:\\3MIT\\ids_research\\.venv\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "D:\\3MIT\\ids_research\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+      "version": "0.3.31.dev",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ]
+}
